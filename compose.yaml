@@ -7,5 +7,16 @@ services:
     env_file: .env
     volumes:
       - model-data:/models
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "8000:8000"
+    volumes:
+      - model-data:/models:ro
+    depends_on:
+      train:
+        condition: service_completed_successfully
 volumes:
   model-data:
