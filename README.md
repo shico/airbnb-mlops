@@ -32,11 +32,15 @@ notebooks/
   02_pipeline.ipynb     то же самое через sklearn Pipeline, сохранение в model.pkl
 src/
   train.py              обучение модели для docker
+  api.py                FastAPI с POST /predict
 Dockerfile.train        образ для обучения
+Dockerfile.api          образ для api
+request.json            пример запроса к api
 compose.yaml            сервисы docker compose
 .env.example            пример переменных окружения
 requirements.txt        зависимости для ноутбуков
 requirements-train.txt  зависимости для обучения в docker
+requirements-api.txt    зависимости для api
 ```
 
 ## Настройка S3
@@ -84,20 +88,57 @@ requirements-train.txt  зависимости для обучения в docker
 - `TransformedTargetRegressor` сам логарифмирует цену при обучении и возвращает обратно при предсказании, так что `predict` сразу отдает цену в фунтах
 - `fit` только на train, поэтому все преобразования считаются только по train
 
-Обученный pipeline сохраняю в `models/model.pkl` через pickle, потом загружаю и предсказываю без переобучения, предсказания совпадают с исходной моделью  
-метрики на test такие же, как в первой тетрадке: MAE 72.6, RMSE 124.4, R2 0.54
+Обученный pipeline сохраняю в `models/model.pkl` через pickle, потом загружаю и предсказываю без переобучения, предсказания совпадают с исходной моделью. Метрики на test такие же, как в первой тетрадке: MAE 72.6, RMSE 124.4, R2 0.54
 
 ## Обучение в Docker
 
-`train.py` делает то же, что `02_pipeline`, только без jupyter, читает данные из S3, обучает pipeline, печатает метрики и сохраняет `model.pkl` в `/models`  
-к этой папке подключен docker volume `model-data`, поэтому модель не пропадает после остановки контейнера
+`train.py` делает то же, что `02_pipeline`, только без jupyter: читает данные из S3, обучает pipeline, печатает метрики и сохраняет `model.pkl` в `/models`. к этой папке подключен docker volume `model-data`, поэтому модель не пропадает после остановки контейнера
 
 Нужен Docker Desktop  
 Ключи берутся из `.env` в корне проекта через `env_file`, в образ и в `compose.yaml` они не попадают
 
-Запуск из корня проекта `docker compose up --build train`
+Запуск из корня проекта:
 
-В конце должно быть `модель сохранена: /models/model.pkl` и `exited with code 0`  
+```bash
+docker compose up --build train
+```
+
+В конце должно быть `модель сохранена: /models/model.pkl` и `exited with code 0`
+
+## Обучение и API одной командой
+
+`api.py` это FastAPI сервис  
+при старте он загружает `model.pkl` из того же volume `model-data` и ничего не обучает, в `compose.yaml` два сервиса:
+
+- `train` обучает модель и сохраняет ее в volume, потом завершается
+- `api` ждет, пока `train` успешно завершится, и стартует на порту 8000
+
+Запуск из корня проекта:
+
+```bash
+docker compose up --build
+```
+
+Сначала отработает `train` и завершится с кодом 0, потом поднимется `api`
+
+Для проверки проще всего открыть http://localhost:8000/docs и отправить запрос прямо из браузера
+
+Пример запроса (`request.json`), это реальное объявление, 4 строка из test:
+
+```json
+{"accommodates": 2, "bathrooms": 1, "bedrooms": 1, "beds": 1, "minimum_nights": 1, "neighbourhood_cleansed": "Westminster", "property_type": "Entire rental unit", "room_type": "Entire home/apt"}
+```
+
+Ответ:
+
+```json
+{"price": 220.35}
+```
+
+Настоящая цена этого объявления 332.8, модель занизила на 112 фунтов, так как westminster один из самых дорогих районов, и простая линейная модель там часто недооценивает цену
+
+Остановить: `docker compose down`  
+volume с моделью при этом остается, удалить его вместе с контейнерами это `docker compose down --volumes`
 
 ## Ветки
 
