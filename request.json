@@ -1,0 +1,10 @@
+{
+    "accommodates": 2,
+    "bathrooms": 1,
+    "bedrooms": 1,
+    "beds": 1,
+    "minimum_nights": 1,
+    "neighbourhood_cleansed": "Westminster",
+    "property_type": "Entire rental unit",
+    "room_type": "Entire home/apt"
+}
