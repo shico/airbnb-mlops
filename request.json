@@ -1,10 +1,10 @@
 {
-    "accommodates": 2,
-    "bathrooms": 1,
-    "bedrooms": 1,
-    "beds": 1,
-    "minimum_nights": 1,
-    "neighbourhood_cleansed": "Westminster",
+    "accommodates": 6,
+    "bathrooms": 2,
+    "bedrooms": 2,
+    "beds": 4,
+    "minimum_nights": 2,
+    "neighbourhood_cleansed": "Hillingdon",
     "property_type": "Entire rental unit",
     "room_type": "Entire home/apt"
 }
