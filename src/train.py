@@ -16,7 +16,7 @@ from sklearn.compose import ColumnTransformer, TransformedTargetRegressor
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, r2_score, root_mean_squared_error
-from sklearn.model_selection import train_test_split
+from sklearn.model_selection import GroupShuffleSplit
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
@@ -86,9 +86,13 @@ def main():
 
     data = df[(df[target] > 0) & (df[target] <= max_price)]
 
-    X_train, X_test, y_train, y_test = train_test_split(
-        data[features], data[target], test_size=0.2, random_state=random_state
-    )
+    # делю по объявлениям, как в тетрадках: один listing_id целиком либо в train, либо в test
+    splitter = GroupShuffleSplit(n_splits=1, test_size=0.2, random_state=random_state)
+    train_idx, test_idx = next(splitter.split(data, groups=data["listing_id"]))
+    train_part, test_part = data.iloc[train_idx], data.iloc[test_idx]
+    X_train, y_train = train_part[features], train_part[target]
+    X_test, y_test = test_part[features], test_part[target]
+    print("train:", len(X_train), "test:", len(X_test))
 
     pipeline = build_pipeline()
     pipeline.fit(X_train, y_train)
