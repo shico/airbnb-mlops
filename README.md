@@ -31,9 +31,16 @@ notebooks/
   01_read_data.ipynb    чтение CSV из S3 (семинар 1)
   01_training.ipynb     анализ данных, обучение модели и метрики
   02_pipeline.ipynb     то же самое через sklearn Pipeline, сохранение в model.pkl
+  03_mlflow.ipynb       эксперименты в MLflow и сравнение запусков (ДЗ2)
 src/
-  train.py              обучение модели для docker
+  train.py              обучение модели для docker, функции для ноутбуков и тестов
   api.py                FastAPI с POST /predict
+app.py                  streamlit приложение для анализа предсказаний (ДЗ2)
+examples/               готовые csv с предсказаниями для app.py
+tests/                  тесты pytest (ДЗ2)
+.github/workflows/
+  tests.yml             github actions, запуск pytest (ДЗ2)
+pytest.ini              настройки pytest
 Dockerfile.train        образ для обучения
 Dockerfile.api          образ для api
 request.json            пример запроса к api
@@ -42,6 +49,8 @@ compose.yaml            сервисы docker compose
 requirements.txt        зависимости для ноутбуков
 requirements-train.txt  зависимости для обучения в docker
 requirements-api.txt    зависимости для api
+requirements-dev.txt    зависимости для тестов
+requirements-app.txt    зависимости для streamlit
 ```
 
 ## Настройка S3
@@ -136,6 +145,98 @@ docker compose up --build
 
 Остановить: `docker compose down`  
 volume с моделью при этом остается, удалить его вместе с контейнерами это `docker compose down --volumes`
+
+## MLflow (ДЗ2)
+
+Все в `notebooks/03_mlflow.ipynb`  
+MLflow используется как библиотека прямо в ноутбуке, без отдельного сервера, запуски пишутся в `mlflow.db` , сохраненные модели в `mlruns/`, обе в .gitignore
+
+Функции чтения данных, разбиения, pipeline и метрик берутся из `src/train.py`, код не дублируется  
+Для этого `train.py` разбит на функции `prepare_data`, `split_data`, `build_pipeline`, `evaluate`, `save_pipeline` и `load_pipeline`, docker работает как раньше
+
+В каждом запуске:
+- гиперпараметры: модель, `alpha`, `min_frequency`, настройки разбиения
+- метрики на test: MAE, RMSE, R2
+- обученный pipeline целиком (вместе с предобработкой) как артефакт запуска через `mlflow.sklearn.log_model`
+
+Сделал 4 запуска, сравнение через `mlflow.search_runs()`:
+
+| запуск | модель | alpha | min_frequency | mae | rmse | r2 |
+|---|---|---|---|---|---|---|
+| ridge-a100 | ridge | 100 | 10 | 74.72 | 141.53 | 0.423 |
+| ridge-a10 | ridge | 10 | 10 | 74.80 | 141.42 | 0.424 |
+| linreg-minfreq1 | linearregression | 0 | 1 | 74.83 | 141.85 | 0.420 |
+| linreg-minfreq10 | linearregression | 0 | 10 | 74.85 | 141.45 | 0.423 |
+
+Разница между запусками меньше 0.2 фунта при средней ошибке 75, это шум  
+Регуляризация не помогает, потому что признаков мало, а строк 16 тысяч  
+Без склейки редких категорий rmse чуть хуже, так что `min_frequency=10` из дз1 оправдан, в docker и api оставил модель из дз1 как самую простую
+
+Запуск: открыть ноутбук и выполнить все ячейки  
+Данные берутся из `data/listings.csv`, если файл скачан, иначе из S3 по ключам из `.env`
+
+## Тесты (ДЗ2)
+
+Тесты в `tests/`, запускаются без обучения на полных данных, без s3 и без docker  
+вместо датасета маленькая таблица из 23 строк в `tests/conftest.py`, вместо S3 mock
+
+| файл | что проверяет |
+|---|---|
+| `test_data.py` | `prepare_data` выкидывает выбросы и пустые цены, `split_data` не кладет один listing_id в train и test, чтение из s3 через mock boto3, ошибка без ключей |
+| `test_pipeline.py` | после преобразований строк столько же и нет пропусков, числовые признаки отмасштабированы, предсказаний столько же сколько строк и они положительные, новая категория и пропуск не ломают predict |
+| `test_model_io.py` | pipeline сохраняется в pickle и после загрузки дает те же предсказания |
+| `test_api.py` | POST /predict через FastAPI TestClient отдает ту же цену что pipeline, плохие запросы получают 422 |
+
+Чтобы подставить в api тестовую модель `api.py` теперь читает `MODEL_PATH` при старте, а не при импорте, в docker все работает как раньше
+
+Запуск из корня проекта:
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+## CI: GitHub Actions (ДЗ2)
+
+Workflow `.github/workflows/tests.yml` запускается на каждый push и pull request:
+
+1. берет код (`actions/checkout`)
+2. ставит python 3.12, как в docker (`actions/setup-python`)
+3. ставит зависимости из `requirements-dev.txt`
+4. запускает `pytest`
+
+docker, ключи s3, mlflow и обучение на полных данных в ci не нужны, тесты работают на маленьких данных и mock, результаты во вкладке actions репозитория
+
+## Streamlit (ДЗ2)
+
+`app.py` это локальный интерфейс для анализа результатов инференса, docker и api не нужны
+
+Запуск из корня проекта:
+
+```bash
+pip install -r requirements-app.txt
+python -m streamlit run app.py
+```
+
+Откроется http://localhost:8501, cлева загружаются два csv - новая выборка и базовая, если ничего не загружать, берутся примеры из `examples/`  
+В CSV обязательна колонка `prediction`, если есть еще `price`, приложение посчитает ошибки
+
+Что показывает:
+
+- новая выборка число объектов, среднее, медиана, стандартное отклонение и таблица статистик
+- распределение предсказаний доли объектов по интервалам цены
+- если есть настоящая цена MAE, RMSE и график предсказание против цены
+- сравнение с базовой среднее в обеих выборках с разницей и доли по одинаковым интервалам цены на одном графике
+- фильтр по типу комнаты слева
+
+Примеры в `examples/` это предсказания модели из ДЗ1 на test:
+
+- `predictions_base.csv`: снимок 2026-03-21, 1198 строк
+- `predictions_new.csv`: снимок 2026-09-17, 1397 строк
+
+Между ними средняя предсказанная цена выросла на 3 фунта, доли по интервалам почти не поменялись, MAE 68.6 и 74.5
+
+Как сделаны: модель из ДЗ1 (`build_pipeline` из `src/train.py`) обучена на train с тем же разбиением по `listing_id`, что в ДЗ1, затем предсказаны цены для test, и test разделен по дате снимка, а именно самый ранний снимок стал базовой выборкой, самый поздний новой, в файлах признаки, настоящая цена `price` и предсказание `prediction`
 
 ## Ветки
 
