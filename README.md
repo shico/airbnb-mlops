@@ -31,9 +31,14 @@ notebooks/
   01_read_data.ipynb    чтение CSV из S3 (семинар 1)
   01_training.ipynb     анализ данных, обучение модели и метрики
   02_pipeline.ipynb     то же самое через sklearn Pipeline, сохранение в model.pkl
+  03_mlflow.ipynb       эксперименты в MLflow и сравнение запусков (ДЗ2)
 src/
-  train.py              обучение модели для docker
+  train.py              обучение модели для docker, функции для ноутбуков и тестов
   api.py                FastAPI с POST /predict
+tests/                  тесты pytest (ДЗ2)
+.github/workflows/
+  tests.yml             github actions, запуск pytest (ДЗ2)
+pytest.ini              настройки pytest
 Dockerfile.train        образ для обучения
 Dockerfile.api          образ для api
 request.json            пример запроса к api
@@ -42,6 +47,7 @@ compose.yaml            сервисы docker compose
 requirements.txt        зависимости для ноутбуков
 requirements-train.txt  зависимости для обучения в docker
 requirements-api.txt    зависимости для api
+requirements-dev.txt    зависимости для тестов
 ```
 
 ## Настройка S3
@@ -161,7 +167,7 @@ MLflow используется как библиотека прямо в ноу
 
 Разница между запусками меньше 0.2 фунта при средней ошибке 75, это шум  
 Регуляризация не помогает, потому что признаков мало, а строк 16 тысяч  
-Без склейки редких категорий rmse чуть хуже, так что `min_frequency=10` из lp1 оправдан, в docker и api оставил модель из дз1 как самую простую
+Без склейки редких категорий rmse чуть хуже, так что `min_frequency=10` из дз1 оправдан, в docker и api оставил модель из дз1 как самую простую
 
 Запуск: открыть ноутбук и выполнить все ячейки  
 Данные берутся из `data/listings.csv`, если файл скачан, иначе из S3 по ключам из `.env`
@@ -186,6 +192,18 @@ MLflow используется как библиотека прямо в ноу
 pip install -r requirements-dev.txt
 pytest
 ```
+
+## CI: GitHub Actions (ДЗ2)
+
+Workflow `.github/workflows/tests.yml` запускается на каждый push и pull request:
+
+1. берет код (`actions/checkout`)
+2. ставит python 3.12, как в docker (`actions/setup-python`)
+3. ставит зависимости из `requirements-dev.txt`
+4. запускает `pytest`
+
+docker, ключи s3, mlflow и обучение на полных данных в ci не нужны, тесты работают на маленьких данных и mock, результаты во вкладке actions репозитория, значок вверху readme показывает статус последнего запуска в main
+
 
 ## Ветки
 
