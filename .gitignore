@@ -25,3 +25,8 @@ models/
 Thumbs.db
 .vscode/
 .idea/
+
+#mlflow
+mlflow.db
+mlruns/
+mlartifacts/
