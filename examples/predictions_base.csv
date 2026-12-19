@@ -1,0 +1,1199 @@
+snapshot_date,accommodates,bathrooms,bedrooms,beds,minimum_nights,neighbourhood_cleansed,property_type,room_type,price,prediction
+2026-03-21,8,2.0,3.0,4.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,288.0,529.65
+2026-03-21,2,1.0,1.0,1.0,1.0,Barnet,Entire serviced apartment,Entire home/apt,79.8,131.69
+2026-03-21,2,1.0,1.0,1.0,3.0,Haringey,Private room in rental unit,Private room,82.0,73.61
+2026-03-21,2,1.0,1.0,1.0,2.0,Waltham Forest,Private room in home,Private room,137.0,65.23
+2026-03-21,2,1.0,1.0,,1.0,Lambeth,Room in hotel,Private room,77.25,114.83
+2026-03-21,6,1.0,3.0,3.0,1.0,Hammersmith and Fulham,Entire condo,Entire home/apt,255.2,325.71
+2026-03-21,1,1.0,1.0,1.0,7.0,Hammersmith and Fulham,Private room in condo,Private room,65.14,83.68
+2026-03-21,5,1.0,2.0,4.0,3.0,Lewisham,Entire condo,Entire home/apt,217.0,186.17
+2026-03-21,6,2.0,3.0,4.0,5.0,Kensington and Chelsea,Entire condo,Entire home/apt,713.2,465.95
+2026-03-21,2,1.0,1.0,1.0,2.0,Merton,Private room in home,Private room,135.0,76.94
+2026-03-21,2,2.0,1.0,1.0,2.0,Brent,Private room in home,Private room,39.37,84.68
+2026-03-21,3,1.0,1.0,2.0,3.0,Hackney,Entire home,Entire home/apt,321.67,168.74
+2026-03-21,7,2.5,2.0,2.0,1.0,Ealing,Entire rental unit,Entire home/apt,145.0,264.13
+2026-03-21,1,1.0,1.0,1.0,4.0,Lewisham,Private room in home,Private room,65.75,57.76
+2026-03-21,5,1.0,3.0,3.0,1.0,Lambeth,Entire rental unit,Entire home/apt,203.5,257.49
+2026-03-21,4,1.0,2.0,2.0,2.0,Southwark,Entire rental unit,Entire home/apt,137.0,216.22
+2026-03-21,4,2.0,2.0,2.0,1.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,252.0,350.61
+2026-03-21,6,2.0,3.0,3.0,2.0,Waltham Forest,Entire home,Entire home/apt,194.0,258.1
+2026-03-21,2,1.0,1.0,1.0,2.0,Hackney,Private room in home,Private room,124.5,79.22
+2026-03-21,2,1.5,1.0,1.0,3.0,Southwark,Private room in home,Private room,89.67,83.68
+2026-03-21,5,1.0,2.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,242.75,339.85
+2026-03-21,5,2.0,2.0,3.0,5.0,Croydon,Entire rental unit,Entire home/apt,135.0,173.96
+2026-03-21,1,1.0,1.0,1.0,1.0,Hounslow,Private room in rental unit,Private room,58.0,66.51
+2026-03-21,3,1.0,2.0,2.0,3.0,Haringey,Entire rental unit,Entire home/apt,120.0,171.77
+2026-03-21,5,1.0,2.0,2.0,2.0,Brent,Entire rental unit,Entire home/apt,208.27,227.11
+2026-03-21,7,2.0,3.0,6.0,4.0,Bexley,Entire home,Entire home/apt,171.25,214.43
+2026-03-21,2,0.5,1.0,1.0,1.0,Lambeth,Private room in rental unit,Private room,63.0,79.15
+2026-03-21,3,1.0,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,244.44,212.19
+2026-03-21,4,1.0,1.0,3.0,1.0,Croydon,Entire rental unit,Entire home/apt,80.0,130.14
+2026-03-21,6,2.0,3.0,3.0,2.0,Camden,Entire rental unit,Entire home/apt,430.0,390.33
+2026-03-21,2,1.0,1.0,1.0,4.0,Lewisham,Entire rental unit,Entire home/apt,102.33,126.1
+2026-03-21,4,2.0,2.0,2.0,1.0,Hammersmith and Fulham,Entire home,Entire home/apt,205.41,251.64
+2026-03-21,6,1.5,3.0,5.0,4.0,Lambeth,Entire home,Entire home/apt,170.04,273.39
+2026-03-21,2,1.0,1.0,1.0,3.0,Hammersmith and Fulham,Private room in condo,Private room,88.67,93.97
+2026-03-21,2,1.0,1.0,1.0,3.0,Havering,Entire condo,Entire home/apt,181.67,131.65
+2026-03-21,2,1.0,1.0,2.0,3.0,Ealing,Private room in rental unit,Private room,79.0,67.69
+2026-03-21,2,1.0,1.0,1.0,2.0,Southwark,Private room in home,Private room,82.0,80.86
+2026-03-21,4,1.5,1.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,198.0,284.09
+2026-03-21,6,1.0,2.0,3.0,1.0,Westminster,Entire condo,Entire home/apt,387.0,398.19
+2026-03-21,6,1.0,2.0,3.0,2.0,Wandsworth,Entire rental unit,Entire home/apt,200.0,283.12
+2026-03-21,2,2.5,2.0,2.0,1.0,Sutton,Private room in home,Private room,59.0,73.32
+2026-03-21,7,2.0,3.0,4.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,331.0,489.66
+2026-03-21,2,1.0,1.0,2.0,2.0,Hounslow,Private room in home,Private room,67.5,66.32
+2026-03-21,2,1.0,1.0,1.0,2.0,Tower Hamlets,Entire condo,Entire home/apt,133.67,171.21
+2026-03-21,4,1.0,2.0,2.0,2.0,Camden,Entire condo,Entire home/apt,317.0,286.8
+2026-03-21,11,2.0,4.0,7.0,1.0,Islington,Entire rental unit,Entire home/apt,399.0,534.93
+2026-03-21,7,3.0,4.0,4.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,350.0,613.12
+2026-03-21,1,1.0,0.0,1.0,7.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,109.39,180.2
+2026-03-21,9,2.0,4.0,6.0,1.0,Barnet,Entire home,Entire home/apt,300.0,352.88
+2026-03-21,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,257.0,278.85
+2026-03-21,12,2.5,4.0,7.0,1.0,Hackney,Entire home,Entire home/apt,267.56,564.84
+2026-03-21,2,1.0,2.0,2.0,2.0,Waltham Forest,Private room in townhouse,Private room,113.0,83.09
+2026-03-21,2,1.0,1.0,1.0,2.0,Bromley,Private room in home,Private room,88.5,64.88
+2026-03-21,6,3.0,3.0,3.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,588.0,499.57
+2026-03-21,4,1.0,1.0,3.0,2.0,Brent,Entire rental unit,Entire home/apt,231.5,173.92
+2026-03-21,4,3.0,2.0,3.0,1.0,Kensington and Chelsea,Entire home,Entire home/apt,442.78,370.73
+2026-03-21,2,1.0,1.0,1.0,2.0,Tower Hamlets,Entire condo,Entire home/apt,216.0,171.21
+2026-03-21,2,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Private room in rental unit,Private room,132.15,89.79
+2026-03-21,4,1.0,1.0,1.0,2.0,Hounslow,Entire rental unit,Entire home/apt,114.5,162.54
+2026-03-21,1,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Hotel room,123.0,155.72
+2026-03-21,4,1.0,2.0,2.0,3.0,Lewisham,Entire home,Entire home/apt,76.33,172.82
+2026-03-21,7,2.0,2.0,3.0,1.0,Wandsworth,Entire serviced apartment,Entire home/apt,344.5,341.6
+2026-03-21,2,1.0,1.0,1.0,4.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,131.75,166.67
+2026-03-21,2,1.0,1.0,1.0,1.0,Lambeth,Private room in rental unit,Private room,789.0,82.52
+2026-03-21,4,1.5,2.0,2.0,1.0,Wandsworth,Entire home,Entire home/apt,257.5,262.18
+2026-03-21,4,1.0,1.0,2.0,5.0,Kensington and Chelsea,Entire condo,Entire home/apt,320.8,284.7
+2026-03-21,2,1.0,1.0,1.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,162.5,169.13
+2026-03-21,2,1.0,1.0,1.0,1.0,Hillingdon,Private room in rental unit,Private room,63.0,67.42
+2026-03-21,5,2.0,2.0,4.0,1.0,Waltham Forest,Entire rental unit,Entire home/apt,149.0,196.02
+2026-03-21,2,1.0,1.0,3.0,5.0,Merton,Entire condo,Entire home/apt,182.6,151.05
+2026-03-21,8,2.0,4.0,5.0,3.0,Westminster,Entire condo,Entire home/apt,493.33,642.02
+2026-03-21,9,2.0,4.0,6.0,1.0,Barnet,Entire home,Entire home/apt,300.0,352.88
+2026-03-21,2,1.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,201.95,240.36
+2026-03-21,4,1.0,1.0,1.0,3.0,Barnet,Entire home,Entire home/apt,85.33,154.79
+2026-03-21,4,1.0,2.0,2.0,2.0,Tower Hamlets,Entire condo,Entire home/apt,220.0,229.16
+2026-03-21,6,1.0,2.0,2.0,1.0,Lambeth,Entire rental unit,Entire home/apt,900.0,249.04
+2026-03-21,2,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Private room in rental unit,Private room,101.94,89.79
+2026-03-21,4,1.5,2.0,2.0,2.0,Tower Hamlets,Entire condo,Entire home/apt,180.67,238.84
+2026-03-21,10,3.5,5.0,7.0,3.0,Merton,Entire home,Entire home/apt,453.33,574.62
+2026-03-21,4,2.0,2.0,2.0,2.0,Croydon,Entire rental unit,Entire home/apt,165.0,168.23
+2026-03-21,2,1.0,1.0,0.0,1.0,Redbridge,Entire guesthouse,Entire home/apt,84.0,120.55
+2026-03-21,4,1.0,1.0,1.0,1.0,Lewisham,Entire guesthouse,Entire home/apt,91.5,132.52
+2026-03-21,1,1.0,1.0,1.0,1.0,Islington,Private room in rental unit,Private room,60.0,84.22
+2026-03-21,3,1.0,1.0,1.0,3.0,Westminster,Private room in rental unit,Private room,72.27,137.29
+2026-03-21,4,1.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,291.0,323.93
+2026-03-21,2,1.0,1.0,1.0,2.0,Sutton,Private room in guest suite,Private room,78.0,77.57
+2026-03-21,6,1.0,2.0,3.0,4.0,Tower Hamlets,Entire rental unit,Entire home/apt,201.0,243.65
+2026-03-21,4,1.0,1.0,2.0,1.0,Southwark,Private room in rental unit,Private room,107.0,98.84
+2026-03-21,2,1.0,1.0,0.0,1.0,Lambeth,Private room in home,Private room,77.6,80.86
+2026-03-21,1,1.5,1.0,1.0,1.0,Hammersmith and Fulham,Private room in condo,Private room,37.0,91.17
+2026-03-21,3,1.0,1.0,1.0,3.0,Islington,Entire rental unit,Entire home/apt,174.67,187.15
+2026-03-21,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Room in hotel,Private room,212.0,180.36
+2026-03-21,2,1.0,1.0,1.0,3.0,Haringey,Entire rental unit,Entire home/apt,85.67,139.83
+2026-03-21,4,1.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,202.5,270.62
+2026-03-21,4,1.0,1.0,1.0,1.0,Hounslow,Entire serviced apartment,Entire home/apt,257.0,165.72
+2026-03-21,4,1.0,1.0,2.0,3.0,Westminster,Entire condo,Entire home/apt,213.02,293.37
+2026-03-21,1,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,97.0,78.04
+2026-03-21,3,1.0,1.0,2.0,1.0,Hackney,Private room in home,Private room,145.0,84.38
+2026-03-21,2,1.0,0.0,1.0,1.0,Lewisham,Entire rental unit,Entire home/apt,67.0,110.88
+2026-03-21,4,1.0,1.0,2.0,2.0,Enfield,Entire home,Entire home/apt,199.0,168.69
+2026-03-21,2,1.0,1.0,1.0,7.0,Tower Hamlets,Private room in rental unit,Private room,47.18,81.44
+2026-03-21,4,2.0,2.0,3.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,354.0,238.48
+2026-03-21,1,1.0,1.0,1.0,1.0,Brent,Entire rental unit,Entire home/apt,62.5,143.87
+2026-03-21,2,1.0,2.0,2.0,3.0,Kensington and Chelsea,Private room in condo,Private room,276.33,148.42
+2026-03-21,5,1.0,2.0,1.0,1.0,Hackney,Entire condo,Entire home/apt,288.33,256.04
+2026-03-21,6,2.5,3.0,3.0,3.0,Greenwich,Entire home,Entire home/apt,185.67,273.98
+2026-03-21,2,1.0,1.0,1.0,2.0,Southwark,Private room in rental unit,Private room,55.0,85.11
+2026-03-21,10,3.0,4.0,9.0,5.0,Lambeth,Entire home,Entire home/apt,422.24,445.12
+2026-03-21,8,1.0,4.0,4.0,1.0,Waltham Forest,Entire home,Entire home/apt,204.0,320.24
+2026-03-21,2,1.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,139.5,240.36
+2026-03-21,6,2.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,635.0,405.13
+2026-03-21,2,1.0,1.0,1.0,1.0,Bromley,Private room in condo,Private room,79.0,73.08
+2026-03-21,5,1.5,3.0,2.0,3.0,Southwark,Entire home,Entire home/apt,343.33,287.74
+2026-03-21,3,2.0,1.0,1.0,1.0,Hackney,Entire condo,Entire home/apt,383.0,201.56
+2026-03-21,4,1.0,2.0,3.0,1.0,Southwark,Entire rental unit,Entire home/apt,197.6,211.23
+2026-03-21,2,0.5,1.0,1.0,1.0,Lewisham,Entire rental unit,Entire home/apt,113.0,123.66
+2026-03-21,2,1.5,1.0,1.0,2.0,Havering,Private room in townhouse,Private room,96.0,73.07
+2026-03-21,1,1.0,1.0,1.0,5.0,Redbridge,Private room in rental unit,Private room,56.6,63.3
+2026-03-21,3,1.0,1.0,1.0,7.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,274.0,248.68
+2026-03-21,1,1.0,1.0,1.0,2.0,Southwark,Private room in home,Private room,90.0,74.14
+2026-03-21,4,1.0,0.0,2.0,2.0,Wandsworth,Entire condo,Entire home/apt,183.0,194.41
+2026-03-21,2,1.0,1.0,1.0,2.0,Havering,Private room in rental unit,Private room,98.0,65.33
+2026-03-21,4,1.0,2.0,2.0,4.0,Ealing,Entire rental unit,Entire home/apt,133.0,176.34
+2026-03-21,2,3.0,1.0,2.0,1.0,Westminster,Private room in serviced apartment,Private room,53.0,311.87
+2026-03-21,3,2.0,2.0,2.0,4.0,Lewisham,Entire rental unit,Entire home/apt,166.38,168.32
+2026-03-21,5,1.5,3.0,4.0,3.0,Lewisham,Entire home,Entire home/apt,184.67,214.54
+2026-03-21,2,1.5,1.0,1.0,1.0,Lambeth,Private room in rental unit,Private room,102.0,86.03
+2026-03-21,5,1.0,1.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,164.0,294.7
+2026-03-21,5,1.0,2.0,4.0,2.0,Kensington and Chelsea,Entire condo,Entire home/apt,428.0,346.48
+2026-03-21,4,1.0,2.0,3.0,5.0,Kingston upon Thames,Entire rental unit,Entire home/apt,171.2,189.0
+2026-03-21,4,1.0,2.0,2.0,2.0,Camden,Entire condo,Entire home/apt,333.4,286.8
+2026-03-21,2,2.0,1.0,1.0,5.0,Lewisham,Entire rental unit,Entire home/apt,108.6,136.01
+2026-03-21,1,1.0,1.0,1.0,2.0,Barnet,Private room in home,Private room,49.5,59.18
+2026-03-21,6,1.0,2.0,0.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,246.0,402.61
+2026-03-21,2,1.0,1.0,1.0,2.0,Lambeth,Entire home,Entire home/apt,183.0,157.98
+2026-03-21,2,1.5,1.0,1.0,7.0,Tower Hamlets,Entire loft,Entire home/apt,280.4,151.99
+2026-03-21,10,3.5,5.0,5.0,3.0,Hammersmith and Fulham,Entire townhouse,Entire home/apt,947.67,775.91
+2026-03-21,7,2.5,5.0,5.0,4.0,Lewisham,Entire home,Entire home/apt,285.33,359.56
+2026-03-21,2,1.0,1.0,1.0,2.0,Hounslow,Entire condo,Entire home/apt,118.0,146.08
+2026-03-21,1,2.5,1.0,1.0,1.0,Waltham Forest,Private room in home,Private room,39.0,68.29
+2026-03-21,8,2.0,3.0,4.0,4.0,Westminster,Entire rental unit,Entire home/apt,341.0,530.09
+2026-03-21,2,1.5,1.0,1.0,1.0,Hammersmith and Fulham,Private room in rental unit,Private room,160.0,93.61
+2026-03-21,4,1.0,1.0,2.0,2.0,Bromley,Entire rental unit,Entire home/apt,114.5,149.56
+2026-03-21,3,1.0,1.0,2.0,1.0,Hackney,Entire rental unit,Entire home/apt,219.0,168.53
+2026-03-21,2,1.0,1.0,1.0,2.0,Islington,Entire home,Entire home/apt,162.75,175.73
+2026-03-21,2,1.0,1.0,2.0,2.0,Tower Hamlets,Entire rental unit,Entire home/apt,163.0,155.51
+2026-03-21,2,1.0,1.0,1.0,1.0,Southwark,Private room in condo,Private room,164.33,91.06
+2026-03-21,2,1.0,0.0,1.0,3.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,98.67,144.46
+2026-03-21,4,1.0,1.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,171.75,272.59
+2026-03-21,6,2.0,4.0,4.0,2.0,Hackney,Entire home,Entire home/apt,522.5,352.45
+2026-03-21,10,3.0,5.0,6.0,1.0,Hammersmith and Fulham,Entire home,Entire home/apt,930.0,634.24
+2026-03-21,2,1.0,1.0,1.0,1.0,Waltham Forest,Private room in home,Private room,91.29,65.71
+2026-03-21,5,2.0,3.0,3.0,1.0,Hackney,Entire rental unit,Entire home/apt,400.0,284.66
+2026-03-21,2,1.0,0.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,142.0,174.03
+2026-03-21,4,1.0,1.0,3.0,2.0,Sutton,Entire rental unit,Entire home/apt,240.0,127.36
+2026-03-21,1,2.0,1.0,1.0,3.0,Kingston upon Thames,Private room in home,Private room,47.33,73.65
+2026-03-21,10,2.0,3.0,5.0,2.0,Islington,Entire rental unit,Entire home/apt,287.5,446.1
+2026-03-21,2,1.0,1.0,1.0,2.0,Hackney,Entire rental unit,Entire home/apt,183.0,158.28
+2026-03-21,5,1.0,1.0,1.0,5.0,Westminster,Entire rental unit,Entire home/apt,297.0,304.3
+2026-03-21,1,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,58.0,78.04
+2026-03-21,2,0.0,1.0,1.0,3.0,Westminster,Entire condo,Entire home/apt,169.67,234.52
+2026-03-21,2,1.0,1.0,2.0,2.0,Enfield,Private room in home,Private room,91.5,69.89
+2026-03-21,4,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,240.0,287.52
+2026-03-21,2,1.0,1.0,1.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,139.0,169.13
+2026-03-21,2,1.0,1.0,1.0,2.0,Tower Hamlets,Entire condo,Entire home/apt,442.5,171.21
+2026-03-21,2,1.0,1.0,1.0,1.0,Ealing,Private room in bed and breakfast,Private room,120.0,85.35
+2026-03-21,4,2.0,2.0,2.0,1.0,Hammersmith and Fulham,Entire condo,Entire home/apt,320.0,264.43
+2026-03-21,1,1.0,1.0,1.0,2.0,Brent,Private room in rental unit,Private room,64.5,75.19
+2026-03-21,2,1.0,1.0,1.0,2.0,Wandsworth,Private room in condo,Private room,62.5,102.84
+2026-03-21,6,2.0,3.0,4.0,3.0,Kensington and Chelsea,Entire home,Entire home/apt,358.0,449.95
+2026-03-21,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Private room in rental unit,Private room,145.0,125.84
+2026-03-21,2,0.5,1.0,1.0,1.0,Brent,Private room in home,Private room,57.33,75.28
+2026-03-21,2,1.0,1.0,1.0,5.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,186.2,231.55
+2026-03-21,4,2.5,4.0,1.0,1.0,Islington,Entire home,Entire home/apt,257.06,373.16
+2026-03-21,5,1.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,429.0,342.33
+2026-03-21,2,1.0,1.0,1.0,3.0,Lewisham,Entire rental unit,Entire home/apt,130.47,127.02
+2026-03-21,6,1.0,3.0,4.0,7.0,Waltham Forest,Entire home,Entire home/apt,123.25,222.19
+2026-03-21,4,1.0,1.0,2.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,129.0,186.09
+2026-03-21,2,1.0,1.0,1.0,1.0,Lewisham,Private room in condo,Private room,66.0,72.04
+2026-03-21,4,2.0,2.0,2.0,3.0,Islington,Entire rental unit,Entire home/apt,377.0,249.64
+2026-03-21,3,1.0,2.0,2.0,2.0,Lewisham,Entire rental unit,Entire home/apt,187.5,157.21
+2026-03-21,8,2.5,4.0,5.0,6.0,Richmond upon Thames,Entire home,Entire home/apt,397.71,444.41
+2026-03-21,4,1.0,2.0,2.0,1.0,Lambeth,Entire rental unit,Entire home/apt,366.5,209.69
+2026-03-21,2,1.0,2.0,1.0,2.0,Lewisham,Private room in townhouse,Private room,99.5,84.01
+2026-03-21,4,1.0,2.0,3.0,2.0,Barnet,Entire guesthouse,Entire home/apt,125.6,145.16
+2026-03-21,4,2.0,2.0,2.0,2.0,Westminster,Entire condo,Entire home/apt,666.5,372.84
+2026-03-21,1,1.0,1.0,1.0,5.0,Haringey,Private room in home,Private room,44.8,63.17
+2026-03-21,3,1.0,1.0,1.0,3.0,Islington,Entire rental unit,Entire home/apt,174.67,187.15
+2026-03-21,2,1.0,1.0,1.0,1.0,Hounslow,Private room in home,Private room,42.0,68.91
+2026-03-21,5,2.0,2.0,2.0,2.0,Newham,Entire rental unit,Entire home/apt,253.0,241.07
+2026-03-21,6,2.5,3.0,4.0,2.0,Lewisham,Entire home,Entire home/apt,320.0,255.82
+2026-03-21,1,1.0,1.0,1.0,3.0,Camden,Private room in rental unit,Private room,71.0,96.41
+2026-03-21,2,1.0,1.0,2.0,2.0,Kingston upon Thames,Private room in home,Private room,79.88,72.18
+2026-03-21,2,1.0,1.0,1.0,2.0,Tower Hamlets,Entire loft,Entire home/apt,187.0,151.25
+2026-03-21,2,1.0,1.0,3.0,1.0,Newham,Private room in home,Private room,60.37,72.08
+2026-03-21,4,1.0,2.0,2.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,303.0,226.38
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Private room in rental unit,Private room,122.0,127.8
+2026-03-21,2,2.0,1.0,1.0,1.0,Camden,Private room in townhouse,Private room,66.0,124.29
+2026-03-21,9,1.0,2.0,5.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,50.0,347.09
+2026-03-21,3,1.0,2.0,1.0,6.0,Hackney,Entire rental unit,Entire home/apt,187.15,194.7
+2026-03-21,2,1.0,1.0,1.0,6.0,Hillingdon,Entire rental unit,Entire home/apt,140.83,123.54
+2026-03-21,6,2.0,3.0,3.0,2.0,Barnet,Entire rental unit,Entire home/apt,313.0,251.47
+2026-03-21,2,1.0,1.0,1.0,1.0,Barking and Dagenham,Private room in home,Private room,32.0,56.98
+2026-03-21,5,1.0,2.0,2.0,1.0,Lewisham,Entire condo,Entire home/apt,189.0,200.85
+2026-03-21,4,1.0,3.0,2.0,2.0,Lambeth,Entire home,Entire home/apt,211.5,245.71
+2026-03-21,1,1.0,2.0,0.0,1.0,Croydon,Private room in rental unit,Private room,46.0,67.38
+2026-03-21,2,2.0,1.0,1.0,2.0,Westminster,Private room in rental unit,Private room,120.0,137.85
+2026-03-21,2,1.0,1.0,1.0,2.0,Westminster,Private room in home,Private room,100.0,120.56
+2026-03-21,2,1.0,1.0,1.0,1.0,Hackney,Private room in rental unit,Private room,69.0,84.0
+2026-03-21,3,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,164.0,255.89
+2026-03-21,4,2.0,2.0,1.0,1.0,Lambeth,Entire rental unit,Entire home/apt,229.0,234.86
+2026-03-21,2,1.0,1.0,4.0,1.0,Bexley,Private room in home,Private room,50.0,50.66
+2026-03-21,8,2.0,3.0,4.0,1.0,Camden,Entire rental unit,Entire home/apt,417.0,452.74
+2026-03-21,2,1.0,1.0,1.0,2.0,Islington,Private room in rental unit,Private room,74.18,91.17
+2026-03-21,2,0.5,1.0,1.0,7.0,Lewisham,Private room in rental unit,Private room,41.08,62.23
+2026-03-21,2,1.0,1.0,1.0,1.0,Croydon,Room in hotel,Private room,35.83,87.98
+2026-03-21,2,1.5,1.0,1.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,334.0,246.67
+2026-03-21,8,2.0,3.0,4.0,2.0,Westminster,Entire rental unit,Entire home/apt,437.67,537.86
+2026-03-21,2,1.0,1.0,1.0,1.0,Barnet,Private room in guest suite,Private room,108.0,88.61
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Private room in condo,Private room,75.0,135.7
+2026-03-21,2,1.0,1.0,1.0,2.0,Hounslow,Entire home,Entire home/apt,206.0,138.99
+2026-03-21,5,1.5,3.0,3.0,1.0,Croydon,Entire home,Entire home/apt,291.0,202.88
+2026-03-21,3,1.0,1.0,2.0,1.0,Haringey,Room in hotel,Private room,139.0,113.37
+2026-03-21,4,1.0,2.0,2.0,2.0,Lewisham,Entire home,Entire home/apt,179.67,174.09
+2026-03-21,1,3.0,1.0,1.0,2.0,Westminster,Private room in condo,Private room,55.6,145.88
+2026-03-21,4,1.0,2.0,2.0,1.0,Lambeth,Entire condo,Entire home/apt,190.2,223.87
+2026-03-21,4,1.0,1.0,2.0,5.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,270.6,266.69
+2026-03-21,7,3.5,5.0,5.0,5.0,Ealing,Entire home,Entire home/apt,741.8,404.78
+2026-03-21,1,1.0,0.0,1.0,1.0,Greenwich,Private room in home,Private room,50.0,53.11
+2026-03-21,2,0.5,1.0,1.0,1.0,Waltham Forest,Private room in home,Private room,55.0,63.02
+2026-03-21,5,2.0,2.0,2.0,1.0,Islington,Entire rental unit,Entire home/apt,273.94,276.04
+2026-03-21,2,1.0,0.0,1.0,2.0,Brent,Entire rental unit,Entire home/apt,82.5,133.93
+2026-03-21,2,1.0,1.0,1.0,4.0,Kingston upon Thames,Entire rental unit,Entire home/apt,101.91,146.63
+2026-03-21,4,1.0,1.0,2.0,1.0,Westminster,Private room in rental unit,Private room,102.6,147.26
+2026-03-21,2,1.0,2.0,2.0,7.0,Enfield,Entire rental unit,Entire home/apt,65.29,156.6
+2026-03-21,2,1.0,1.0,1.0,2.0,Tower Hamlets,Entire condo,Entire home/apt,175.5,171.21
+2026-03-21,8,3.0,3.0,4.0,1.0,Camden,Entire home,Entire home/apt,474.0,499.5
+2026-03-21,2,1.0,1.0,1.0,2.0,Newham,Private room in rental unit,Private room,56.0,80.12
+2026-03-21,4,1.0,1.0,1.0,2.0,Lambeth,Entire rental unit,Entire home/apt,130.0,184.73
+2026-03-21,1,1.0,1.0,1.0,1.0,Hackney,Private room in rental unit,Private room,269.0,77.03
+2026-03-21,2,1.0,1.0,1.0,7.0,Southwark,Entire rental unit,Entire home/apt,157.73,155.73
+2026-03-21,1,1.0,1.0,1.0,2.0,Kingston upon Thames,Private room in home,Private room,46.0,68.25
+2026-03-21,4,1.0,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,158.33,231.24
+2026-03-21,4,1.0,2.0,2.0,3.0,Tower Hamlets,Entire home,Entire home/apt,180.33,216.48
+2026-03-21,1,1.5,1.0,1.0,2.0,Bromley,Private room in rental unit,Private room,42.5,65.28
+2026-03-21,4,2.0,2.0,2.0,1.0,Westminster,Private room in townhouse,Private room,480.0,199.32
+2026-03-21,2,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,86.0,85.11
+2026-03-21,6,2.0,2.0,4.0,2.0,Lambeth,Entire serviced apartment,Entire home/apt,342.36,255.63
+2026-03-21,6,2.0,4.0,4.0,2.0,Westminster,Entire rental unit,Entire home/apt,765.0,526.21
+2026-03-21,3,1.0,2.0,2.0,1.0,Havering,Entire home,Entire home/apt,100.0,156.17
+2026-03-21,3,1.0,0.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,206.0,223.62
+2026-03-21,1,1.0,1.0,1.0,1.0,Wandsworth,Private room in condo,Private room,75.0,95.02
+2026-03-21,4,1.0,2.0,2.0,2.0,Ealing,Entire rental unit,Entire home/apt,210.0,178.94
+2026-03-21,2,1.5,1.0,1.0,6.0,Hammersmith and Fulham,Private room in rental unit,Private room,99.5,90.23
+2026-03-21,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in rental unit,Private room,77.0,97.56
+2026-03-21,3,1.0,1.0,2.0,2.0,Lewisham,Entire rental unit,Entire home/apt,164.67,135.26
+2026-03-21,3,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,236.0,251.97
+2026-03-21,8,1.5,2.0,4.0,1.0,Camden,Entire rental unit,Entire home/apt,605.0,374.03
+2026-03-21,2,1.0,1.0,1.0,2.0,Tower Hamlets,Private room in rental unit,Private room,227.5,84.49
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,332.8,242.12
+2026-03-21,2,1.0,1.0,1.0,5.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,229.4,165.46
+2026-03-21,4,1.0,1.0,2.0,2.0,Croydon,Entire rental unit,Entire home/apt,150.5,133.23
+2026-03-21,2,3.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,51.35,100.53
+2026-03-21,4,1.0,2.0,2.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,193.5,226.38
+2026-03-21,1,0.5,1.0,1.0,1.0,Brent,Private room in home,Private room,47.0,69.02
+2026-03-21,4,1.0,1.0,3.0,2.0,Hackney,Entire rental unit,Entire home/apt,169.18,176.84
+2026-03-21,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,257.0,278.85
+2026-03-21,4,3.0,2.0,2.0,2.0,Southwark,Entire rental unit,Entire home/apt,400.0,255.12
+2026-03-21,5,1.0,1.0,1.0,4.0,Camden,Entire rental unit,Entire home/apt,244.75,256.07
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,193.0,202.23
+2026-03-21,8,2.0,2.0,5.0,1.0,Westminster,Entire townhouse,Entire home/apt,333.0,531.07
+2026-03-21,3,1.0,1.0,1.0,5.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,274.0,252.34
+2026-03-21,1,0.5,1.0,1.0,1.0,Brent,Private room in home,Private room,35.0,69.02
+2026-03-21,2,1.0,1.0,1.0,3.0,Ealing,Private room in home,Private room,57.33,66.32
+2026-03-21,3,1.5,1.0,2.0,1.0,Camden,Private room in rental unit,Private room,64.0,117.55
+2026-03-21,2,1.0,1.0,1.0,1.0,Richmond upon Thames,Room in hotel,Private room,170.0,130.46
+2026-03-21,1,1.5,1.0,1.0,5.0,Brent,Private room in home,Private room,43.4,72.85
+2026-03-21,2,1.0,0.0,1.0,1.0,Westminster,Entire condo,Entire home/apt,149.0,222.48
+2026-03-21,2,1.0,1.0,1.0,1.0,Waltham Forest,Private room in rental unit,Private room,60.3,69.18
+2026-03-21,3,1.0,1.0,2.0,2.0,Lambeth,Entire rental unit,Entire home/apt,181.5,164.37
+2026-03-21,1,1.0,2.0,2.0,2.0,Islington,Private room in condo,Private room,87.0,100.13
+2026-03-21,4,1.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,484.0,323.93
+2026-03-21,3,2.0,1.0,2.0,1.0,Camden,Private room in rental unit,Private room,76.6,122.54
+2026-03-21,4,1.0,1.0,2.0,7.0,Bromley,Entire home,Entire home/apt,184.21,146.49
+2026-03-21,4,1.0,2.0,3.0,5.0,Wandsworth,Entire rental unit,Entire home/apt,215.8,233.25
+2026-03-21,4,1.0,2.0,2.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,163.0,216.22
+2026-03-21,4,1.0,3.0,3.0,2.0,Greenwich,Entire home,Entire home/apt,165.5,205.28
+2026-03-21,5,1.0,2.0,3.0,1.0,Richmond upon Thames,Entire rental unit,Entire home/apt,266.0,244.07
+2026-03-21,2,1.0,1.0,1.0,5.0,Westminster,Entire rental unit,Entire home/apt,161.0,235.15
+2026-03-21,6,1.0,2.0,4.0,1.0,Redbridge,Entire rental unit,Entire home/apt,325.6,202.11
+2026-03-21,3,1.0,1.0,1.0,1.0,Redbridge,Entire rental unit,Entire home/apt,131.5,147.28
+2026-03-21,1,2.0,1.0,1.0,2.0,Hounslow,Private room in home,Private room,68.5,68.18
+2026-03-21,4,1.0,1.0,2.0,1.0,Haringey,Entire condo,Entire home/apt,114.95,174.55
+2026-03-21,2,1.0,1.0,1.0,4.0,Westminster,Entire serviced apartment,Entire home/apt,424.7,239.73
+2026-03-21,2,1.0,1.0,1.0,4.0,Sutton,Entire rental unit,Entire home/apt,178.75,112.3
+2026-03-21,1,1.0,1.0,1.0,3.0,Westminster,Private room in rental unit,Private room,106.67,115.53
+2026-03-21,1,1.0,1.0,1.0,1.0,Hillingdon,Entire home,Entire home/apt,62.99,119.43
+2026-03-21,6,2.0,3.0,5.0,2.0,Westminster,Entire rental unit,Entire home/apt,209.98,439.43
+2026-03-21,2,1.0,0.0,1.0,7.0,Newham,Entire rental unit,Entire home/apt,162.39,126.17
+2026-03-21,2,1.0,1.0,1.0,2.0,Westminster,Private room in townhouse,Private room,91.5,136.04
+2026-03-21,4,1.0,1.0,1.0,2.0,Lewisham,Entire guesthouse,Entire home/apt,134.5,131.56
+2026-03-21,2,1.0,1.0,1.0,3.0,Ealing,Entire condo,Entire home/apt,169.33,141.65
+2026-03-21,5,1.0,1.0,3.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,146.07,196.68
+2026-03-21,3,1.0,1.0,2.0,1.0,Brent,Entire condo,Entire home/apt,176.0,176.97
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,260.0,202.23
+2026-03-21,4,1.0,2.0,2.0,3.0,Lambeth,Entire rental unit,Entire home/apt,175.67,206.65
+2026-03-21,2,1.0,1.0,1.0,2.0,Bromley,Entire rental unit,Entire home/apt,80.0,129.8
+2026-03-21,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in rental unit,Private room,95.0,97.56
+2026-03-21,2,1.0,1.0,1.0,6.0,Hackney,Entire condo,Entire home/apt,135.83,164.13
+2026-03-21,1,1.5,1.0,0.0,2.0,Barnet,Private room in home,Private room,46.0,63.65
+2026-03-21,2,1.5,1.0,1.0,1.0,Newham,Private room in home,Private room,55.0,79.95
+2026-03-21,3,1.0,1.0,2.0,1.0,Westminster,Room in hotel,Private room,65.0,193.6
+2026-03-21,3,1.0,2.0,2.0,5.0,Southwark,Entire rental unit,Entire home/apt,228.4,194.1
+2026-03-21,2,1.0,1.0,1.0,7.0,Lambeth,Tiny home,Entire home/apt,64.07,166.53
+2026-03-21,4,1.0,,1.0,1.0,Brent,Shared room in rental unit,Shared room,19.57,93.02
+2026-03-21,2,1.0,1.0,1.0,1.0,Waltham Forest,Room in hotel,Private room,89.0,99.34
+2026-03-21,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Private room in home,Private room,52.0,119.58
+2026-03-21,4,2.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,397.5,293.93
+2026-03-21,2,1.0,1.0,1.0,3.0,Brent,Private room in rental unit,Private room,60.48,81.4
+2026-03-21,2,1.0,1.0,1.0,3.0,Hammersmith and Fulham,Entire condo,Entire home/apt,146.07,179.26
+2026-03-21,4,1.5,2.0,0.0,1.0,Lambeth,Entire rental unit,Entire home/apt,172.0,232.36
+2026-03-21,4,1.0,1.0,2.0,2.0,Brent,Entire rental unit,Entire home/apt,211.5,179.34
+2026-03-21,2,1.0,1.0,1.0,1.0,Croydon,Private room in home,Private room,86.0,58.16
+2026-03-21,1,1.0,1.0,1.0,2.0,Richmond upon Thames,Private room in townhouse,Private room,68.5,88.79
+2026-03-21,4,1.0,2.0,2.0,6.0,Enfield,Entire rental unit,Entire home/apt,91.33,187.4
+2026-03-21,3,1.5,1.0,2.0,2.0,Southwark,Private room in rental unit,Private room,77.0,93.81
+2026-03-21,2,1.0,1.0,2.0,1.0,Brent,Entire rental unit,Entire home/apt,194.0,152.07
+2026-03-21,2,1.0,1.0,1.0,1.0,Greenwich,Private room in guesthouse,Private room,100.0,74.42
+2026-03-21,2,2.0,1.0,1.0,3.0,Hackney,Private room in home,Private room,45.6,85.48
+2026-03-21,4,1.0,2.0,2.0,3.0,Lambeth,Entire condo,Entire home/apt,321.0,220.63
+2026-03-21,10,2.0,3.0,0.0,1.0,Camden,Entire rental unit,Entire home/apt,280.0,607.35
+2026-03-21,6,2.0,2.0,3.0,1.0,Hounslow,Entire rental unit,Entire home/apt,295.0,230.89
+2026-03-21,4,2.5,2.0,2.0,2.0,Southwark,Entire rental unit,Entire home/apt,420.33,244.78
+2026-03-21,3,1.0,2.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,120.0,246.53
+2026-03-21,2,1.0,0.0,1.0,3.0,Westminster,Entire rental unit,Entire home/apt,285.0,205.37
+2026-03-21,3,1.0,1.0,1.0,5.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,274.0,252.34
+2026-03-21,6,2.0,2.0,3.0,4.0,Newham,Entire rental unit,Entire home/apt,336.5,251.09
+2026-03-21,6,1.0,2.0,2.0,2.0,Greenwich,Entire townhouse,Entire home/apt,246.0,250.08
+2026-03-21,2,1.0,0.0,1.0,1.0,Barnet,Entire condo,Entire home/apt,79.0,119.52
+2026-03-21,5,2.0,2.0,4.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,244.33,352.51
+2026-03-21,2,2.0,1.0,1.0,4.0,Kingston upon Thames,Entire condo,Entire home/apt,107.75,170.09
+2026-03-21,1,1.0,1.0,1.0,1.0,Bexley,Private room in home,Private room,33.0,50.97
+2026-03-21,6,1.0,1.0,3.0,1.0,Lewisham,Entire rental unit,Entire home/apt,160.0,171.12
+2026-03-21,2,0.0,1.0,1.0,1.0,Tower Hamlets,Private room in hostel,Private room,113.0,98.49
+2026-03-21,1,1.0,1.0,1.0,3.0,Southwark,Private room in townhouse,Private room,64.67,83.1
+2026-03-21,2,2.0,1.0,1.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,255.0,257.08
+2026-03-21,6,1.5,3.0,5.0,1.0,Camden,Entire rental unit,Entire home/apt,297.0,354.89
+2026-03-21,2,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,74.0,85.11
+2026-03-21,5,1.0,1.0,1.0,4.0,Camden,Entire rental unit,Entire home/apt,244.75,256.07
+2026-03-21,4,2.0,2.0,2.0,3.0,Havering,Entire rental unit,Entire home/apt,160.0,179.38
+2026-03-21,1,1.0,1.0,1.0,1.0,Merton,Private room in home,Private room,87.0,71.07
+2026-03-21,6,1.0,2.0,4.0,1.0,Lambeth,Entire rental unit,Entire home/apt,360.0,234.24
+2026-03-21,2,0.5,1.0,1.0,2.0,Sutton,Private room in townhouse,Private room,62.5,61.64
+2026-03-21,2,1.0,1.0,1.0,2.0,Westminster,Private room in rental unit,Private room,103.0,126.87
+2026-03-21,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,357.6,278.85
+2026-03-21,6,1.5,2.0,3.0,2.0,Haringey,Entire rental unit,Entire home/apt,142.5,226.41
+2026-03-21,4,1.0,2.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,331.0,268.65
+2026-03-21,2,1.5,1.0,1.0,2.0,Islington,Private room in home,Private room,78.0,90.3
+2026-03-21,4,2.0,2.0,0.0,3.0,Westminster,Entire rental unit,Entire home/apt,433.67,368.6
+2026-03-21,3,1.0,1.0,1.0,2.0,Newham,Entire rental unit,Entire home/apt,139.5,165.8
+2026-03-21,4,1.0,2.0,3.0,2.0,Southwark,Entire rental unit,Entire home/apt,263.5,209.7
+2026-03-21,2,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,108.98,85.11
+2026-03-21,2,1.0,1.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,266.0,196.12
+2026-03-21,3,1.0,1.0,1.0,1.0,Hillingdon,Entire condo,Entire home/apt,115.26,149.15
+2026-03-21,6,2.0,2.0,3.0,2.0,Camden,Entire rental unit,Entire home/apt,341.5,336.04
+2026-03-21,2,1.0,1.0,1.0,2.0,Lambeth,Entire home,Entire home/apt,143.0,157.98
+2026-03-21,4,2.0,2.0,2.0,2.0,Westminster,Entire condo,Entire home/apt,305.5,372.84
+2026-03-21,4,1.0,1.0,2.0,1.0,City of London,Entire serviced apartment,Entire home/apt,397.8,365.61
+2026-03-21,2,1.0,1.0,2.0,1.0,Camden,Private room in guesthouse,Private room,170.0,108.41
+2026-03-21,6,2.0,3.0,3.0,1.0,Westminster,Entire condo,Entire home/apt,338.5,502.28
+2026-03-21,1,0.5,1.0,1.0,2.0,Kingston upon Thames,Private room in villa,Private room,81.5,83.3
+2026-03-21,3,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,154.0,251.97
+2026-03-21,3,1.0,1.0,1.0,1.0,Kingston upon Thames,Entire guest suite,Entire home/apt,126.0,134.44
+2026-03-21,2,1.0,1.0,1.0,1.0,Greenwich,Private room in rental unit,Private room,107.0,71.0
+2026-03-21,1,1.0,1.0,1.0,4.0,Haringey,Private room in home,Private room,48.0,63.64
+2026-03-21,5,1.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,228.24,352.97
+2026-03-21,4,1.5,1.0,2.0,2.0,Lewisham,Entire serviced apartment,Entire home/apt,184.75,155.54
+2026-03-21,5,1.5,3.0,2.0,3.0,Southwark,Entire home,Entire home/apt,343.33,287.74
+2026-03-21,4,1.0,1.0,2.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,286.0,196.26
+2026-03-21,1,1.0,1.0,1.0,1.0,Waltham Forest,Private room in home,Private room,72.0,60.24
+2026-03-21,16,5.5,5.0,10.0,3.0,Barnet,Entire home,Entire home/apt,648.17,869.65
+2026-03-21,4,2.0,2.0,2.0,4.0,Westminster,Entire rental unit,Entire home/apt,453.75,344.21
+2026-03-21,2,1.0,1.0,1.0,1.0,Islington,Private room in rental unit,Private room,63.0,91.84
+2026-03-21,4,1.0,1.0,2.0,2.0,Camden,Entire serviced apartment,Entire home/apt,216.5,234.03
+2026-03-21,1,3.0,1.0,1.0,2.0,Wandsworth,Private room in rental unit,Private room,43.94,104.9
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,178.0,242.12
+2026-03-21,4,2.0,2.0,2.0,5.0,Brent,Entire rental unit,Entire home/apt,342.4,221.47
+2026-03-21,2,1.0,1.0,1.0,3.0,Bromley,Private room in home,Private room,71.53,64.4
+2026-03-21,4,1.0,2.0,2.0,4.0,Merton,Entire rental unit,Entire home/apt,255.46,202.85
+2026-03-21,2,1.0,1.0,1.0,1.0,Croydon,Private room in condo,Private room,115.0,65.05
+2026-03-21,9,2.0,2.0,6.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,306.0,502.57
+2026-03-21,1,1.0,0.0,1.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,102.0,134.48
+2026-03-21,2,1.0,1.0,1.0,2.0,Hackney,Entire rental unit,Entire home/apt,125.0,158.28
+2026-03-21,2,1.0,1.0,1.0,2.0,Merton,Entire rental unit,Entire home/apt,116.5,153.76
+2026-03-21,1,1.5,1.0,0.0,1.0,Bromley,Private room in home,Private room,69.0,64.44
+2026-03-21,6,1.5,4.0,4.0,1.0,Newham,Entire home,Entire home/apt,285.5,327.44
+2026-03-21,2,1.5,0.0,1.0,6.0,Croydon,Entire condo,Entire home/apt,68.17,107.5
+2026-03-21,1,1.0,1.0,1.0,2.0,Hackney,Private room in home,Private room,28.76,72.64
+2026-03-21,2,1.0,1.0,1.0,2.0,Sutton,Private room in guest suite,Private room,78.0,77.57
+2026-03-21,4,1.0,1.0,2.0,5.0,Harrow,Private room in guesthouse,Private room,89.5,76.89
+2026-03-21,6,1.0,2.0,3.0,1.0,Lambeth,Entire rental unit,Entire home/apt,205.0,241.52
+2026-03-21,4,1.0,2.0,2.0,1.0,Southwark,Entire rental unit,Entire home/apt,158.0,217.81
+2026-03-21,4,2.0,2.0,2.0,4.0,Harrow,Entire condo,Entire home/apt,224.21,189.21
+2026-03-21,2,1.0,1.0,1.0,1.0,Southwark,Private room in rental unit,Private room,52.5,85.74
+2026-03-21,5,1.0,2.0,2.0,1.0,Islington,Entire rental unit,Entire home/apt,235.08,254.14
+2026-03-21,3,1.0,1.0,2.0,7.0,Wandsworth,Entire rental unit,Entire home/apt,255.57,187.18
+2026-03-21,2,1.5,1.0,1.0,5.0,Southwark,Private room in condo,Private room,55.8,92.18
+2026-03-21,4,2.0,2.0,2.0,2.0,Westminster,Entire serviced apartment,Entire home/apt,287.65,353.47
+2026-03-21,2,1.0,1.0,1.0,2.0,Haringey,Private room in home,Private room,98.0,70.44
+2026-03-21,8,2.0,3.0,4.0,1.0,Camden,Entire rental unit,Entire home/apt,572.87,452.74
+2026-03-21,6,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,153.0,341.39
+2026-03-21,6,2.5,3.0,4.0,3.0,Ealing,Entire home,Entire home/apt,369.33,265.18
+2026-03-21,4,1.0,2.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,443.25,268.65
+2026-03-21,4,1.0,1.0,2.0,4.0,Tower Hamlets,Entire rental unit,Entire home/apt,368.75,182.05
+2026-03-21,6,1.0,2.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,410.83,370.31
+2026-03-21,1,0.5,1.0,1.0,3.0,Wandsworth,Private room in rental unit,Private room,71.0,84.57
+2026-03-21,2,1.0,1.0,1.0,2.0,Lewisham,Private room in home,Private room,107.5,63.95
+2026-03-21,6,2.0,3.0,3.0,2.0,Camden,Entire home,Entire home/apt,583.0,396.53
+2026-03-21,8,1.5,4.0,5.0,4.0,Brent,Entire home,Entire home/apt,223.0,377.5
+2026-03-21,3,1.0,1.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,185.0,250.14
+2026-03-21,3,1.0,1.0,1.0,3.0,Southwark,Entire rental unit,Entire home/apt,127.0,174.77
+2026-03-21,2,1.0,1.0,1.0,7.0,Islington,Entire rental unit,Entire home/apt,115.02,166.76
+2026-03-21,1,1.0,1.0,1.0,2.0,Ealing,Private room in home,Private room,50.0,61.24
+2026-03-21,3,1.0,1.0,2.0,1.0,Hammersmith and Fulham,Entire serviced apartment,Entire home/apt,118.0,182.25
+2026-03-21,2,1.0,1.0,1.0,2.0,Ealing,Private room in rental unit,Private room,69.13,70.33
+2026-03-21,4,1.5,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,214.0,335.13
+2026-03-21,2,1.0,1.0,1.0,2.0,Hackney,Entire rental unit,Entire home/apt,207.5,158.28
+2026-03-21,5,2.0,2.0,4.0,1.0,Brent,Entire rental unit,Entire home/apt,285.29,233.73
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,1012.0,202.23
+2026-03-21,1,1.0,1.0,1.0,1.0,Greenwich,Private room in rental unit,Private room,86.0,65.09
+2026-03-21,5,2.0,3.0,4.0,7.0,Harrow,Entire home,Entire home/apt,219.57,209.8
+2026-03-21,1,1.0,1.0,1.0,1.0,Croydon,Entire guest suite,Entire home/apt,79.0,87.84
+2026-03-21,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in home,Private room,100.0,92.69
+2026-03-21,2,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Private room in condo,Private room,51.35,95.36
+2026-03-21,7,1.0,3.0,6.0,1.0,Lambeth,Entire rental unit,Entire home/apt,171.5,278.93
+2026-03-21,2,1.0,1.0,1.0,2.0,Merton,Private room in home,Private room,137.0,76.94
+2026-03-21,1,1.0,1.0,1.0,5.0,Enfield,Private room in bed and breakfast,Private room,34.0,81.99
+2026-03-21,6,2.0,3.0,3.0,2.0,Kensington and Chelsea,Entire condo,Entire home/apt,678.0,491.02
+2026-03-21,5,2.0,3.0,3.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,468.2,425.26
+2026-03-21,5,1.0,2.0,4.0,1.0,Croydon,Entire rental unit,Entire home/apt,186.0,159.9
+2026-03-21,1,1.0,0.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,120.0,185.55
+2026-03-21,1,1.0,1.0,1.0,2.0,Westminster,Private room in bed and breakfast,Private room,103.0,140.07
+2026-03-21,6,2.0,2.0,2.0,2.0,Wandsworth,Entire rental unit,Entire home/apt,252.0,317.06
+2026-03-21,5,1.0,1.0,1.0,1.0,Camden,Private room in condo,Private room,39.0,146.74
+2026-03-21,4,1.0,3.0,3.0,2.0,Ealing,Entire rental unit,Entire home/apt,176.5,201.65
+2026-03-21,10,3.5,5.0,6.0,1.0,Wandsworth,Entire home,Entire home/apt,585.0,717.55
+2026-03-21,2,1.0,1.0,1.0,1.0,Lambeth,Private room in rental unit,Private room,102.0,82.52
+2026-03-21,3,1.0,1.0,2.0,3.0,Camden,Entire rental unit,Entire home/apt,180.33,210.64
+2026-03-21,2,1.0,1.0,1.0,2.0,Ealing,Entire rental unit,Entire home/apt,207.5,133.63
+2026-03-21,2,1.0,1.0,1.0,1.0,Southwark,Private room in rental unit,Private room,106.0,85.74
+2026-03-21,2,0.0,1.0,1.0,3.0,Lambeth,Entire rental unit,Entire home/apt,125.67,142.09
+2026-03-21,2,1.0,1.0,1.0,1.0,Barnet,Entire rental unit,Entire home/apt,121.0,130.11
+2026-03-21,3,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,267.0,254.03
+2026-03-21,6,2.0,3.0,0.0,3.0,Wandsworth,Entire rental unit,Entire home/apt,436.0,388.68
+2026-03-21,4,1.0,2.0,3.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,358.5,219.55
+2026-03-21,2,1.0,1.0,1.0,1.0,Southwark,Entire rental unit,Entire home/apt,128.5,162.71
+2026-03-21,4,0.5,1.0,1.0,2.0,Bromley,Private room in rental unit,Private room,98.0,77.92
+2026-03-21,4,1.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,226.67,314.16
+2026-03-21,4,1.0,1.0,2.0,3.0,Barnet,Entire rental unit,Entire home/apt,178.0,147.75
+2026-03-21,2,1.0,1.0,1.0,1.0,Haringey,Private room in home,Private room,86.73,70.97
+2026-03-21,2,1.0,1.0,1.0,1.0,Hackney,Entire rental unit,Entire home/apt,129.0,159.44
+2026-03-21,5,1.0,2.0,2.0,1.0,Southwark,Entire rental unit,Entire home/apt,169.67,237.36
+2026-03-21,5,1.0,2.0,2.0,7.0,Waltham Forest,Entire rental unit,Entire home/apt,162.94,183.63
+2026-03-21,1,1.0,1.0,1.0,2.0,Lambeth,Private room in home,Private room,45.0,71.36
+2026-03-21,3,1.0,1.0,1.0,1.0,Merton,Entire rental unit,Entire home/apt,166.0,168.82
+2026-03-21,9,2.0,3.0,7.0,2.0,Haringey,Entire rental unit,Entire home/apt,384.9,313.85
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire home,Entire home/apt,119.83,245.97
+2026-03-21,8,2.5,4.0,4.0,3.0,Kensington and Chelsea,Entire condo,Entire home/apt,358.0,679.27
+2026-03-21,4,1.0,1.0,2.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,148.5,194.83
+2026-03-21,5,2.0,2.0,2.0,1.0,Newham,Entire rental unit,Entire home/apt,197.0,242.84
+2026-03-21,2,1.0,1.0,1.0,1.0,Enfield,Private room in home,Private room,66.0,72.62
+2026-03-21,6,1.0,2.0,2.0,5.0,Croydon,Entire home,Entire home/apt,113.57,182.84
+2026-03-21,4,2.0,2.0,2.0,3.0,Westminster,Entire rental unit,Entire home/apt,389.6,346.73
+2026-03-21,4,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,317.5,276.82
+2026-03-21,2,1.0,1.0,1.0,2.0,Wandsworth,Private room in rental unit,Private room,94.5,96.84
+2026-03-21,7,2.0,3.0,4.0,2.0,Newham,Entire home,Entire home/apt,279.75,317.79
+2026-03-21,2,1.0,1.0,1.0,1.0,City of London,Private room in rental unit,Private room,85.2,165.73
+2026-03-21,2,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,136.0,85.11
+2026-03-21,4,2.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,243.0,293.93
+2026-03-21,4,2.0,2.0,2.0,3.0,Wandsworth,Entire rental unit,Entire home/apt,163.0,265.07
+2026-03-21,4,1.5,2.0,2.0,7.0,Camden,Entire rental unit,Entire home/apt,221.71,269.96
+2026-03-21,8,2.5,4.0,5.0,3.0,Havering,Entire home,Entire home/apt,300.51,329.82
+2026-03-21,8,1.0,3.0,4.0,1.0,Lewisham,Entire home,Entire home/apt,233.56,270.32
+2026-03-21,2,1.0,1.0,1.0,1.0,Haringey,Entire rental unit,Entire home/apt,90.0,141.89
+2026-03-21,3,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,197.5,254.03
+2026-03-21,4,1.0,2.0,2.0,3.0,Barnet,Entire rental unit,Entire home/apt,111.42,171.71
+2026-03-21,2,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire home,Entire home/apt,228.33,238.7
+2026-03-21,8,2.0,4.0,5.0,4.0,Westminster,Entire rental unit,Entire home/apt,456.5,597.12
+2026-03-21,1,2.0,2.0,1.0,1.0,Redbridge,Private room in home,Private room,103.0,78.34
+2026-03-21,2,1.0,1.0,1.0,1.0,Brent,Entire condo,Entire home/apt,164.0,167.43
+2026-03-21,2,1.0,1.0,1.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,84.0,161.53
+2026-03-21,4,1.0,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,234.0,231.24
+2026-03-21,5,2.0,2.0,2.0,3.0,Hammersmith and Fulham,Entire condo,Entire home/apt,266.67,283.98
+2026-03-21,1,1.0,1.0,1.0,1.0,Tower Hamlets,Entire guest suite,Entire home/apt,109.0,121.93
+2026-03-21,13,3.0,3.0,6.0,2.0,Lambeth,Entire rental unit,Entire home/apt,188.67,546.65
+2026-03-21,1,2.0,1.0,1.0,3.0,Kingston upon Thames,Private room in home,Private room,47.33,73.65
+2026-03-21,2,1.0,1.0,1.0,1.0,Lambeth,Entire rental unit,Entire home/apt,156.0,156.64
+2026-03-21,2,1.5,1.0,1.0,7.0,Camden,Entire rental unit,Entire home/apt,123.25,201.74
+2026-03-21,4,1.0,1.0,2.0,3.0,Camden,Entire condo,Entire home/apt,289.33,245.08
+2026-03-21,2,1.0,1.0,1.0,2.0,Tower Hamlets,Private room in home,Private room,102.5,80.27
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,208.0,242.12
+2026-03-21,2,1.0,1.0,1.0,3.0,Camden,Entire condo,Entire home/apt,59.66,212.78
+2026-03-21,3,1.0,1.0,1.0,2.0,Havering,Entire condo,Entire home/apt,114.5,144.56
+2026-03-21,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,177.5,278.85
+2026-03-21,2,1.0,1.0,2.0,3.0,Ealing,Entire condo,Entire home/apt,79.0,137.37
+2026-03-21,2,1.0,1.0,1.0,4.0,Southwark,Private room in condo,Private room,74.75,89.07
+2026-03-21,1,2.0,1.0,1.0,1.0,Harrow,Private room in home,Private room,149.0,62.01
+2026-03-21,2,1.0,1.0,1.0,7.0,Croydon,Entire home,Entire home/apt,65.86,113.23
+2026-03-21,2,1.0,1.0,1.0,1.0,Lambeth,Private room in rental unit,Private room,115.0,82.52
+2026-03-21,3,1.0,1.0,2.0,1.0,Southwark,Entire rental unit,Entire home/apt,187.6,171.99
+2026-03-21,2,1.0,0.0,1.0,4.0,Tower Hamlets,Entire rental unit,Entire home/apt,103.25,135.96
+2026-03-21,2,1.0,1.0,2.0,1.0,Barnet,Entire rental unit,Entire home/apt,91.5,126.18
+2026-03-21,2,1.0,1.0,1.0,2.0,Greenwich,Private room in home,Private room,104.0,66.95
+2026-03-21,6,2.0,3.0,4.0,2.0,Hammersmith and Fulham,Entire home,Entire home/apt,331.0,324.14
+2026-03-21,2,1.0,1.0,1.0,3.0,Tower Hamlets,Private room in rental unit,Private room,80.0,83.87
+2026-03-21,2,1.0,1.0,1.0,2.0,Harrow,Entire home,Entire home/apt,106.0,125.58
+2026-03-21,1,1.0,1.0,1.0,1.0,Bexley,Private room in home,Private room,65.0,50.97
+2026-03-21,1,1.0,1.0,1.0,3.0,Westminster,Private room in rental unit,Private room,68.8,115.53
+2026-03-21,6,1.0,3.0,4.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,361.67,321.3
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,94.0,242.12
+2026-03-21,4,1.0,1.0,2.0,2.0,Camden,Entire condo,Entire home/apt,224.43,246.87
+2026-03-21,2,1.5,1.0,1.0,1.0,Camden,Private room in condo,Private room,52.0,118.08
+2026-03-21,3,1.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,371.0,261.93
+2026-03-21,2,1.0,2.0,1.0,1.0,Islington,Private room in rental unit,Private room,166.16,106.8
+2026-03-21,2,1.0,1.0,1.0,3.0,Tower Hamlets,Private room in rental unit,Private room,63.33,83.87
+2026-03-21,3,1.0,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,136.0,212.19
+2026-03-21,2,1.0,1.0,1.0,1.0,Southwark,Entire condo,Entire home/apt,79.88,173.73
+2026-03-21,6,2.0,2.0,2.0,3.0,Tower Hamlets,Entire rental unit,Entire home/apt,208.0,274.88
+2026-03-21,3,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,493.67,256.04
+2026-03-21,5,1.0,3.0,2.0,1.0,Lambeth,Entire condo,Entire home/apt,189.0,283.43
+2026-03-21,3,1.5,1.0,2.0,3.0,Tower Hamlets,Private room in home,Private room,63.0,87.83
+2026-03-21,2,1.0,0.0,1.0,1.0,Ealing,Entire rental unit,Entire home/apt,170.2,115.8
+2026-03-21,2,1.0,1.0,1.0,7.0,Merton,Entire rental unit,Entire home/apt,114.14,148.24
+2026-03-21,4,2.0,2.0,2.0,1.0,Southwark,Entire rental unit,Entire home/apt,214.1,236.59
+2026-03-21,2,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Private room in rental unit,Private room,96.0,89.79
+2026-03-21,6,2.0,2.0,3.0,1.0,Southwark,Entire rental unit,Entire home/apt,514.0,272.49
+2026-03-21,2,5.0,5.0,5.0,3.0,Barnet,Private room in home,Private room,97.0,144.55
+2026-03-21,4,1.0,2.0,2.0,2.0,Hammersmith and Fulham,Private room in home,Private room,148.5,113.52
+2026-03-21,2,1.0,1.0,1.0,3.0,Westminster,Entire rental unit,Entire home/apt,164.33,238.61
+2026-03-21,2,1.0,1.0,1.0,2.0,Harrow,Entire rental unit,Entire home/apt,97.5,123.6
+2026-03-21,4,1.0,1.0,1.0,1.0,Ealing,Entire rental unit,Entire home/apt,149.0,159.94
+2026-03-21,3,1.0,1.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,199.0,213.74
+2026-03-21,6,1.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,232.8,321.34
+2026-03-21,3,1.0,1.0,1.0,3.0,Greenwich,Entire rental unit,Entire home/apt,266.33,144.9
+2026-03-21,3,1.0,1.0,2.0,2.0,Westminster,Entire condo,Entire home/apt,214.54,271.19
+2026-03-21,6,2.0,2.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,554.0,411.32
+2026-03-21,4,1.0,1.0,2.0,1.0,Islington,Entire condo,Entire home/apt,116.4,214.29
+2026-03-21,4,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,235.0,287.52
+2026-03-21,4,1.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,131.0,285.43
+2026-03-21,6,2.5,3.0,3.0,1.0,Camden,Entire rental unit,Entire home/apt,405.73,409.75
+2026-03-21,3,1.5,1.0,2.0,3.0,Tower Hamlets,Private room in home,Private room,83.0,87.83
+2026-03-21,4,1.0,2.0,2.0,6.0,Enfield,Entire rental unit,Entire home/apt,91.33,187.4
+2026-03-21,1,1.0,1.0,1.0,2.0,Hackney,Private room in rental unit,Private room,188.5,76.46
+2026-03-21,4,2.0,2.0,2.0,2.0,Brent,Entire rental unit,Entire home/apt,350.0,226.37
+2026-03-21,1,0.5,1.0,1.0,5.0,Greenwich,Private room in home,Private room,60.6,57.57
+2026-03-21,6,3.0,3.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,1974.71,511.02
+2026-03-21,4,1.0,1.0,3.0,2.0,Islington,Entire rental unit,Entire home/apt,160.0,193.24
+2026-03-21,3,1.0,1.0,1.0,3.0,Croydon,Entire rental unit,Entire home/apt,73.0,125.11
+2026-03-21,4,1.5,1.0,2.0,6.0,Hackney,Entire rental unit,Entire home/apt,342.5,184.58
+2026-03-21,2,1.0,1.0,1.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,126.33,161.53
+2026-03-21,2,1.0,1.0,1.0,2.0,Southwark,Entire rental unit,Entire home/apt,233.0,161.53
+2026-03-21,1,1.5,1.0,1.0,1.0,Sutton,Private room in rental unit,Private room,37.0,57.68
+2026-03-21,8,2.0,3.0,6.0,1.0,Barnet,Private room in bed and breakfast,Private room,92.0,174.36
+2026-03-21,2,1.0,1.0,1.0,2.0,Haringey,Private room in home,Private room,83.0,70.44
+2026-03-21,2,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,177.0,234.81
+2026-03-21,7,1.0,3.0,3.0,1.0,Croydon,Entire home,Entire home/apt,209.98,231.19
+2026-03-21,2,1.0,1.0,1.0,1.0,Barnet,Entire rental unit,Entire home/apt,212.0,130.11
+2026-03-21,4,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,219.0,274.58
+2026-03-21,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,149.0,278.85
+2026-03-21,3,1.0,0.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,206.0,223.62
+2026-03-21,2,1.0,3.0,1.0,1.0,Brent,Private room in home,Private room,61.28,106.15
+2026-03-21,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,114.5,238.41
+2026-03-21,4,1.0,2.0,2.0,3.0,Lewisham,Entire home,Entire home/apt,76.33,172.82
+2026-03-21,1,1.0,2.0,2.0,1.0,Hillingdon,Entire condo,Entire home/apt,58.0,141.49
+2026-03-21,3,1.0,1.0,1.0,2.0,Southwark,Private room in home,Private room,50.5,88.17
+2026-03-21,2,1.0,1.0,1.0,1.0,Islington,Entire rental unit,Entire home/apt,128.0,174.24
+2026-03-21,2,1.0,1.0,2.0,1.0,Greenwich,Private room in home,Private room,69.0,65.39
+2026-03-21,4,1.0,1.0,2.0,1.0,Islington,Entire home,Entire home/apt,160.0,203.91
+2026-03-21,2,1.0,0.0,2.0,7.0,Ealing,Entire rental unit,Entire home/apt,146.86,107.46
+2026-03-21,2,2.0,1.0,1.0,1.0,Lambeth,Private room in rental unit,Private room,87.0,89.69
+2026-03-21,4,1.0,2.0,2.0,3.0,Lambeth,Private room in rental unit,Private room,150.33,109.01
+2026-03-21,6,1.0,3.0,5.0,5.0,Croydon,Entire home,Entire home/apt,165.0,193.78
+2026-03-21,4,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,172.0,274.58
+2026-03-21,2,2.0,1.0,1.0,6.0,Tower Hamlets,Entire rental unit,Entire home/apt,180.15,169.19
+2026-03-21,2,1.0,1.0,1.0,3.0,Haringey,Entire rental unit,Entire home/apt,85.67,139.83
+2026-03-21,8,3.0,4.0,4.0,1.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,814.0,680.99
+2026-03-21,10,2.5,5.0,6.0,7.0,Lambeth,Entire home,Entire home/apt,709.29,535.87
+2026-03-21,6,2.0,2.0,3.0,1.0,Islington,Entire rental unit,Entire home/apt,466.33,291.74
+2026-03-21,1,1.0,1.0,1.0,1.0,Waltham Forest,Private room in home,Private room,85.0,60.24
+2026-03-21,4,1.0,1.0,3.0,1.0,Brent,Private room in condo,Private room,200.0,98.08
+2026-03-21,2,1.0,1.0,1.0,7.0,Wandsworth,Private room in rental unit,Private room,447.29,93.35
+2026-03-21,6,1.0,2.0,4.0,2.0,Lewisham,Entire home,Entire home/apt,166.25,194.48
+2026-03-21,2,1.0,1.0,1.0,3.0,Westminster,Private room in rental unit,Private room,133.33,125.95
+2026-03-21,3,1.0,1.0,2.0,1.0,Tower Hamlets,Entire condo,Entire home/apt,167.0,182.29
+2026-03-21,5,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,191.7,301.65
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,124.0,202.23
+2026-03-21,2,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Private room in townhouse,Private room,103.0,96.3
+2026-03-21,3,1.0,1.0,2.0,1.0,Islington,Entire rental unit,Entire home/apt,117.0,184.16
+2026-03-21,6,2.0,3.0,3.0,1.0,Westminster,Entire condo,Entire home/apt,338.5,502.28
+2026-03-21,2,1.0,0.0,1.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,98.67,146.59
+2026-03-21,4,2.0,2.0,2.0,4.0,Newham,Entire rental unit,Entire home/apt,219.11,218.0
+2026-03-21,7,1.0,3.0,3.0,1.0,Westminster,Entire condo,Entire home/apt,353.0,503.92
+2026-03-21,6,2.0,3.0,4.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,390.0,319.06
+2026-03-21,2,1.0,1.0,1.0,1.0,Hackney,Private room in home,Private room,115.0,79.81
+2026-03-21,7,2.0,2.0,5.0,2.0,Wandsworth,Entire home,Entire home/apt,342.0,320.2
+2026-03-21,3,2.0,2.0,2.0,2.0,Lambeth,Entire rental unit,Entire home/apt,187.0,207.49
+2026-03-21,1,1.0,1.0,1.0,1.0,Haringey,Private room in home,Private room,27.0,65.06
+2026-03-21,2,2.0,1.0,1.0,1.0,Lambeth,Private room in home,Private room,86.0,85.21
+2026-03-21,3,1.0,1.0,2.0,1.0,Ealing,Entire rental unit,Entire home/apt,154.5,142.3
+2026-03-21,5,1.0,3.0,5.0,1.0,Croydon,Entire rental unit,Entire home/apt,206.4,180.2
+2026-03-21,8,5.0,5.0,4.0,7.0,Westminster,Entire rental unit,Entire home/apt,1556.43,895.87
+2026-03-21,5,1.0,1.0,3.0,1.0,Southwark,Private room in condo,Private room,187.0,110.97
+2026-03-21,2,1.0,1.0,0.0,2.0,Greenwich,Private room in rental unit,Private room,57.5,72.69
+2026-03-21,2,1.0,1.0,1.0,2.0,Bromley,Private room in tiny home,Private room,57.5,82.55
+2026-03-21,2,2.0,1.0,1.0,4.0,Islington,Private room in condo,Private room,153.75,103.69
+2026-03-21,2,1.0,1.0,1.0,1.0,City of London,Private room in rental unit,Private room,82.0,165.73
+2026-03-21,4,2.0,2.0,2.0,7.0,Westminster,Entire rental unit,Entire home/apt,632.71,336.77
+2026-03-21,4,2.0,2.0,2.0,2.0,Tower Hamlets,Entire rental unit,Entire home/apt,163.0,233.16
+2026-03-21,2,1.0,1.0,1.0,1.0,Haringey,Private room in rental unit,Private room,121.0,74.7
+2026-03-21,8,1.5,2.0,4.0,1.0,Westminster,Entire rental unit,Entire home/apt,504.0,447.63
+2026-03-21,6,2.5,4.0,4.0,3.0,Wandsworth,Entire home,Entire home/apt,225.95,422.94
+2026-03-21,1,1.0,1.0,1.0,1.0,Waltham Forest,Private room in home,Private room,68.0,60.24
+2026-03-21,1,1.0,1.0,1.0,2.0,Lambeth,Private room in rental unit,Private room,89.5,75.11
+2026-03-21,4,1.0,1.0,2.0,2.0,Southwark,Entire rental unit,Entire home/apt,225.0,186.09
+2026-03-21,2,1.0,1.0,1.0,1.0,Tower Hamlets,Entire home,Entire home/apt,229.0,164.11
+2026-03-21,1,1.0,1.0,2.0,4.0,Kensington and Chelsea,Private room in bed and breakfast,Private room,97.58,131.8
+2026-03-21,2,1.5,1.0,1.0,1.0,Hounslow,Private room in home,Private room,119.0,71.85
+2026-03-21,5,1.0,1.0,4.0,1.0,Brent,Private room in home,Private room,40.0,92.77
+2026-03-21,4,2.0,2.0,2.0,2.0,Hounslow,Entire rental unit,Entire home/apt,256.2,198.99
+2026-03-21,4,1.0,1.0,1.0,3.0,Redbridge,Private room in home,Private room,76.08,79.18
+2026-03-21,1,1.5,1.0,2.0,3.0,Tower Hamlets,Entire loft,Entire home/apt,108.41,139.23
+2026-03-21,6,2.0,3.0,3.0,2.0,Kensington and Chelsea,Entire home,Entire home/apt,688.5,467.3
+2026-03-21,2,1.0,1.0,1.0,2.0,Barnet,Entire home,Entire home/apt,85.02,131.23
+2026-03-21,2,1.0,1.0,2.0,3.0,Westminster,Entire condo,Entire home/apt,213.0,247.05
+2026-03-21,8,1.0,3.0,0.0,4.0,Camden,Entire rental unit,Entire home/apt,284.75,460.92
+2026-03-21,4,1.0,1.0,2.0,2.0,Waltham Forest,Entire rental unit,Entire home/apt,106.0,150.37
+2026-03-21,3,1.0,1.0,1.0,1.0,Southwark,Entire rental unit,Entire home/apt,152.0,177.35
+2026-03-21,2,1.0,1.0,1.0,1.0,Lewisham,Private room in rental unit,Private room,80.0,67.82
+2026-03-21,2,2.5,1.0,1.0,1.0,Brent,Private room in home,Private room,47.93,88.93
+2026-03-21,3,1.0,1.0,1.0,5.0,Westminster,Entire serviced apartment,Entire home/apt,234.0,259.35
+2026-03-21,4,1.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,385.0,316.66
+2026-03-21,8,2.0,2.0,5.0,1.0,City of London,Entire rental unit,Entire home/apt,267.0,585.97
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,187.2,242.12
+2026-03-21,4,1.0,2.0,2.0,2.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,255.0,320.47
+2026-03-21,2,0.5,1.0,1.0,2.0,Southwark,Private room in rental unit,Private room,77.5,81.63
+2026-03-21,4,1.0,1.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,190.0,232.93
+2026-03-21,4,2.0,2.0,2.0,2.0,Westminster,Entire serviced apartment,Entire home/apt,287.65,353.47
+2026-03-21,2,1.0,1.0,1.0,7.0,Hackney,Entire rental unit,Entire home/apt,159.0,152.6
+2026-03-21,2,1.0,1.0,1.0,1.0,Tower Hamlets,Entire condo,Entire home/apt,118.0,172.47
+2026-03-21,2,0.5,1.0,1.0,1.0,Lambeth,Private room in rental unit,Private room,53.0,79.15
+2026-03-21,4,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,172.0,283.12
+2026-03-21,10,2.0,4.0,5.0,2.0,Westminster,Entire condo,Entire home/apt,475.9,767.67
+2026-03-21,5,2.0,3.0,3.0,3.0,Hounslow,Entire rental unit,Entire home/apt,390.0,242.59
+2026-03-21,7,1.0,2.0,4.0,1.0,Islington,Entire rental unit,Entire home/apt,312.0,283.87
+2026-03-21,2,1.5,1.0,1.0,1.0,Camden,Private room in home,Private room,65.0,105.66
+2026-03-21,2,2.0,1.0,1.0,1.0,Ealing,Private room in home,Private room,41.0,73.17
+2026-03-21,4,1.0,1.0,3.0,1.0,Hackney,Entire condo,Entire home/apt,130.09,190.19
+2026-03-21,4,1.0,1.0,2.0,1.0,Ealing,Entire home,Entire home/apt,113.0,157.58
+2026-03-21,2,1.0,1.0,1.0,3.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,133.67,167.9
+2026-03-21,6,2.0,3.0,5.0,2.0,Enfield,Entire home,Entire home/apt,130.5,268.01
+2026-03-21,4,1.0,2.0,2.0,5.0,Kensington and Chelsea,Entire condo,Entire home/apt,308.2,330.72
+2026-03-21,2,1.0,1.0,1.0,2.0,Newham,Private room in condo,Private room,160.0,85.1
+2026-03-21,2,1.0,1.0,1.0,,Hammersmith and Fulham,Private room in home,Private room,62.77,84.68
+2026-03-21,4,1.5,2.0,2.0,5.0,Waltham Forest,Entire home,Entire home/apt,246.49,181.03
+2026-03-21,2,3.5,1.0,1.0,1.0,Southwark,Private room in home,Private room,79.0,100.31
+2026-03-21,2,2.0,1.0,1.0,2.0,Lambeth,Private room in home,Private room,213.0,84.59
+2026-03-21,5,1.0,2.0,2.0,2.0,Newham,Entire rental unit,Entire home/apt,149.5,221.93
+2026-03-21,2,1.0,1.0,1.0,2.0,Hillingdon,Entire rental unit,Entire home/apt,77.5,127.21
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,174.6,202.23
+2026-03-21,6,2.0,3.0,5.0,2.0,Westminster,Entire rental unit,Entire home/apt,209.98,439.43
+2026-03-21,3,1.0,1.0,0.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,127.0,275.33
+2026-03-21,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in rental unit,Private room,97.0,97.56
+2026-03-21,4,1.0,1.0,4.0,2.0,Westminster,Entire rental unit,Entire home/apt,188.5,260.38
+2026-03-21,6,1.0,2.0,3.0,2.0,Westminster,Entire serviced apartment,Entire home/apt,324.0,374.78
+2026-03-21,2,1.0,1.0,1.0,2.0,Brent,Private room in condo,Private room,138.5,87.1
+2026-03-21,4,2.0,2.0,3.0,2.0,Brent,Entire condo,Entire home/apt,257.0,234.38
+2026-03-21,4,1.0,1.0,4.0,1.0,Bromley,Entire rental unit,Entire home/apt,119.5,141.68
+2026-03-21,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Private room in guest suite,Private room,126.0,162.62
+2026-03-21,6,2.0,2.0,4.0,2.0,Hillingdon,Entire rental unit,Entire home/apt,183.32,206.74
+2026-03-21,5,2.5,3.0,3.0,2.0,Kensington and Chelsea,Entire home,Entire home/apt,325.5,446.95
+2026-03-21,2,1.0,1.0,1.0,3.0,Islington,Entire rental unit,Entire home/apt,588.0,171.71
+2026-03-21,4,1.0,1.0,2.0,1.0,Brent,Private room in rental unit,Private room,107.5,95.24
+2026-03-21,2,1.0,1.0,1.0,2.0,Tower Hamlets,Private room in rental unit,Private room,58.0,84.49
+2026-03-21,4,1.0,2.0,3.0,1.0,Hillingdon,Entire condo,Entire home/apt,189.0,177.68
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,144.1,245.04
+2026-03-21,5,1.0,2.0,2.0,1.0,Southwark,Entire home,Entire home/apt,200.0,241.14
+2026-03-21,2,1.0,1.0,1.0,1.0,Brent,Private room in home,Private room,87.0,78.48
+2026-03-21,2,1.0,1.0,1.0,2.0,Islington,Entire rental unit,Entire home/apt,150.0,172.97
+2026-03-21,4,2.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,336.0,302.87
+2026-03-21,4,1.0,1.0,2.0,1.0,Lambeth,Entire rental unit,Entire home/apt,225.0,180.46
+2026-03-21,7,1.5,4.0,4.0,3.0,Sutton,Entire home,Entire home/apt,300.67,263.76
+2026-03-21,6,1.0,2.0,3.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,598.0,362.0
+2026-03-21,4,1.0,1.0,2.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,130.0,196.26
+2026-03-21,3,1.5,2.0,2.0,2.0,Kensington and Chelsea,Entire condo,Entire home/apt,493.25,323.3
+2026-03-21,1,3.0,1.0,1.0,3.0,Redbridge,Private room in home,Private room,47.67,72.13
+2026-03-21,4,2.0,2.0,2.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,286.0,245.89
+2026-03-21,2,1.0,1.0,1.0,3.0,Barnet,Entire rental unit,Entire home/apt,87.95,128.22
+2026-03-21,2,1.0,1.0,1.0,1.0,Hillingdon,Private room in home,Private room,58.0,64.04
+2026-03-21,6,1.0,3.0,3.0,1.0,Haringey,Entire condo,Entire home/apt,148.5,271.41
+2026-03-21,8,1.5,4.0,4.0,1.0,Croydon,Entire home,Entire home/apt,434.0,295.84
+2026-03-21,4,1.0,2.0,2.0,2.0,Richmond upon Thames,Entire loft,Entire home/apt,161.5,216.26
+2026-03-21,2,1.0,1.0,1.0,3.0,Hackney,Entire rental unit,Entire home/apt,246.33,157.13
+2026-03-21,4,1.0,2.0,2.0,2.0,Islington,Entire rental unit,Entire home/apt,325.0,231.51
+2026-03-21,6,1.0,2.0,3.0,2.0,Wandsworth,Entire rental unit,Entire home/apt,191.0,283.12
+2026-03-21,2,1.0,1.0,1.0,1.0,Hackney,Entire rental unit,Entire home/apt,62.0,159.44
+2026-03-21,3,1.0,1.0,1.0,3.0,Tower Hamlets,Entire rental unit,Entire home/apt,161.9,173.5
+2026-03-21,4,1.5,2.0,2.0,3.0,Lambeth,Entire rental unit,Entire home/apt,182.0,215.38
+2026-03-21,6,1.0,2.0,3.0,1.0,Wandsworth,Entire serviced apartment,Entire home/apt,294.0,288.63
+2026-03-21,3,1.0,1.0,2.0,6.0,Westminster,Entire rental unit,Entire home/apt,235.0,246.72
+2026-03-21,4,1.0,1.0,2.0,1.0,Brent,Entire serviced apartment,Entire home/apt,175.0,182.84
+2026-03-21,2,0.5,1.0,1.0,2.0,Harrow,Private room in rental unit,Private room,103.0,62.35
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Private room in home,Private room,120.67,101.36
+2026-03-21,3,1.5,1.0,1.0,3.0,Tower Hamlets,Entire home,Entire home/apt,194.0,183.72
+2026-03-21,4,2.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,395.67,343.92
+2026-03-21,4,2.5,2.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,1598.0,361.04
+2026-03-21,6,0.5,0.0,3.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,617.0,261.19
+2026-03-21,1,1.0,5.0,1.0,1.0,Wandsworth,Private room in home,Private room,85.0,155.31
+2026-03-21,2,2.0,2.0,1.0,1.0,Enfield,Private room in home,Private room,56.0,91.82
+2026-03-21,16,3.0,5.0,0.0,1.0,Redbridge,Entire home,Entire home/apt,157.5,1011.66
+2026-03-21,4,1.0,2.0,4.0,2.0,Havering,Entire condo,Entire home/apt,102.71,167.02
+2026-03-21,2,1.0,0.0,1.0,5.0,Camden,Entire rental unit,Entire home/apt,73.2,169.02
+2026-03-21,6,2.5,3.0,4.0,2.0,Brent,Entire home,Entire home/apt,359.5,311.01
+2026-03-21,3,1.0,2.0,2.0,3.0,Croydon,Entire rental unit,Entire home/apt,75.89,141.03
+2026-03-21,2,1.0,1.0,1.0,1.0,Lambeth,Private room in condo,Private room,109.0,87.64
+2026-03-21,2,1.0,1.0,1.0,3.0,Newham,Entire condo,Entire home/apt,228.67,161.24
+2026-03-21,2,0.5,1.0,1.0,2.0,Southwark,Private room in rental unit,Private room,77.5,81.63
+2026-03-21,2,1.0,1.0,1.0,3.0,Southwark,Private room in rental unit,Private room,82.67,84.49
+2026-03-21,2,1.0,1.0,1.0,1.0,Waltham Forest,Private room in home,Private room,132.38,65.71
+2026-03-21,8,2.0,2.0,2.0,1.0,City of London,Entire serviced apartment,Entire home/apt,360.0,649.95
+2026-03-21,2,1.0,1.0,,1.0,Kensington and Chelsea,Room in hotel,Private room,160.0,174.91
+2026-03-21,2,1.0,1.0,1.0,1.0,Hackney,Entire rental unit,Entire home/apt,403.2,159.44
+2026-03-21,5,2.0,2.0,3.0,3.0,Westminster,Entire serviced apartment,Entire home/apt,510.0,370.84
+2026-03-21,4,2.0,2.0,2.0,3.0,Hackney,Entire rental unit,Entire home/apt,228.33,228.48
+2026-03-21,4,1.0,2.0,2.0,1.0,Lewisham,Entire condo,Entire home/apt,155.58,184.29
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,87.0,202.23
+2026-03-21,4,1.0,1.0,2.0,1.0,Islington,Entire rental unit,Entire home/apt,120.0,200.71
+2026-03-21,3,1.0,1.0,1.0,2.0,Haringey,Entire rental unit,Entire home/apt,108.5,153.53
+2026-03-21,2,2.0,1.0,2.0,1.0,Merton,Private room in home,Private room,86.0,81.69
+2026-03-21,4,1.0,1.0,3.0,5.0,Kensington and Chelsea,Entire home,Entire home/apt,375.0,262.76
+2026-03-21,8,1.0,2.0,5.0,1.0,Camden,Entire condo,Entire home/apt,376.0,371.58
+2026-03-21,2,1.0,0.0,1.0,3.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,116.67,144.46
+2026-03-21,4,1.0,1.0,2.0,1.0,Haringey,Entire condo,Entire home/apt,149.0,174.55
+2026-03-21,1,1.0,1.0,1.0,2.0,Richmond upon Thames,Private room in rental unit,Private room,100.5,82.78
+2026-03-21,3,1.5,1.0,2.0,1.0,Hammersmith and Fulham,Entire serviced apartment,Entire home/apt,102.0,189.95
+2026-03-21,1,1.0,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,125.0,97.84
+2026-03-21,1,1.0,1.0,1.0,1.0,Southwark,Private room in rental unit,Private room,49.0,78.62
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,112.0,202.23
+2026-03-21,4,1.5,2.0,2.0,4.0,Ealing,Entire home,Entire home/apt,168.83,186.73
+2026-03-21,2,2.0,,1.0,1.0,Brent,Shared room in rental unit,Shared room,36.0,85.02
+2026-03-21,5,1.0,3.0,3.0,2.0,Richmond upon Thames,Entire villa,Entire home/apt,941.5,312.57
+2026-03-21,3,1.0,2.0,2.0,2.0,Ealing,Entire rental unit,Entire home/apt,211.25,164.18
+2026-03-21,2,1.0,1.0,2.0,5.0,Kingston upon Thames,Entire guest suite,Entire home/apt,89.2,116.14
+2026-03-21,1,1.0,1.0,1.0,3.0,Southwark,Private room in townhouse,Private room,64.67,83.1
+2026-03-21,1,1.0,1.0,1.0,1.0,Hillingdon,Private room in rental unit,Private room,58.0,61.81
+2026-03-21,1,1.5,1.0,1.0,2.0,Hillingdon,Private room in home,Private room,174.5,60.77
+2026-03-21,2,1.0,1.0,1.0,2.0,Lewisham,Private room in rental unit,Private room,58.5,67.32
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Private room in rental unit,Private room,124.0,127.8
+2026-03-21,5,3.0,2.0,3.0,2.0,Ealing,Entire guesthouse,Entire home/apt,228.5,193.17
+2026-03-21,1,1.0,1.0,1.0,1.0,Lambeth,Entire rental unit,Entire home/apt,96.0,143.71
+2026-03-21,5,1.0,1.0,2.0,1.0,Ealing,Private room in home,Private room,61.62,84.65
+2026-03-21,1,0.5,1.0,1.0,1.0,Camden,Private room in home,Private room,113.0,89.17
+2026-03-21,4,1.0,2.0,3.0,5.0,Kingston upon Thames,Entire rental unit,Entire home/apt,171.2,189.0
+2026-03-21,2,1.0,1.0,1.0,2.0,Haringey,Entire rental unit,Entire home/apt,142.4,140.85
+2026-03-21,4,2.0,2.0,2.0,1.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,750.0,350.61
+2026-03-21,6,1.0,2.0,2.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,216.0,256.79
+2026-03-21,4,1.0,1.0,2.0,1.0,Camden,Entire guesthouse,Entire home/apt,174.5,201.62
+2026-03-21,4,1.0,1.0,2.0,1.0,Hackney,Entire condo,Entire home/apt,193.0,196.11
+2026-03-21,5,1.0,2.0,3.0,2.0,Lambeth,Entire rental unit,Entire home/apt,204.0,220.02
+2026-03-21,2,2.0,1.0,1.0,1.0,Croydon,Private room in home,Private room,343.0,63.24
+2026-03-21,4,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,166.33,279.02
+2026-03-21,2,1.0,1.0,1.0,7.0,Wandsworth,Entire rental unit,Entire home/apt,141.14,177.09
+2026-03-21,4,1.5,1.0,2.0,1.0,Camden,Private room in home,Private room,89.0,121.77
+2026-03-21,4,1.0,1.0,2.0,1.0,Camden,Entire condo,Entire home/apt,135.0,248.68
+2026-03-21,9,1.5,3.0,6.0,3.0,Southwark,Entire home,Entire home/apt,488.99,358.94
+2026-03-21,9,2.0,4.0,5.0,3.0,Merton,Entire home,Entire home/apt,527.33,426.51
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,332.8,242.12
+2026-03-21,2,1.0,1.0,1.0,2.0,Haringey,Private room in home,Private room,83.0,70.44
+2026-03-21,6,2.0,3.0,3.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,302.33,456.66
+2026-03-21,5,2.0,2.0,2.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,649.0,387.97
+2026-03-21,10,2.0,3.0,5.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,713.0,631.31
+2026-03-21,6,2.0,3.0,3.0,2.0,Kensington and Chelsea,Entire home,Entire home/apt,688.5,467.3
+2026-03-21,2,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Private room in townhouse,Private room,103.0,96.3
+2026-03-21,2,2.0,1.0,1.0,1.0,Hackney,Private room in rental unit,Private room,58.31,91.3
+2026-03-21,4,1.0,1.0,4.0,1.0,Tower Hamlets,Entire condo,Entire home/apt,135.0,186.86
+2026-03-21,2,1.5,1.0,1.0,2.0,Wandsworth,Private room in home,Private room,80.0,95.92
+2026-03-21,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in rental unit,Private room,68.47,97.56
+2026-03-21,4,1.0,1.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,168.0,270.44
+2026-03-21,2,1.0,1.0,1.0,2.0,Islington,Entire rental unit,Entire home/apt,200.0,172.97
+2026-03-21,2,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,143.0,170.37
+2026-03-21,4,2.5,3.0,6.0,1.0,Croydon,Entire home,Entire home/apt,229.0,184.44
+2026-03-21,3,1.0,0.0,1.0,1.0,Islington,Entire rental unit,Entire home/apt,249.0,163.42
+2026-03-21,2,1.0,1.0,1.0,1.0,Redbridge,Private room in home,Private room,58.0,67.55
+2026-03-21,2,1.0,1.0,1.0,1.0,Haringey,Entire rental unit,Entire home/apt,125.0,141.89
+2026-03-21,1,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,59.0,78.04
+2026-03-21,2,1.0,1.0,1.0,5.0,Enfield,Entire serviced apartment,Entire home/apt,131.4,142.7
+2026-03-21,6,1.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,536.35,373.02
+2026-03-21,4,2.0,2.0,1.0,4.0,Islington,Entire rental unit,Entire home/apt,209.5,255.54
+2026-03-21,1,1.0,1.0,1.0,7.0,Wandsworth,Private room in home,Private room,42.43,81.34
+2026-03-21,2,1.0,1.0,1.0,1.0,Brent,Private room in home,Private room,120.0,78.48
+2026-03-21,4,1.0,2.0,2.0,7.0,Hounslow,Entire rental unit,Entire home/apt,182.0,176.61
+2026-03-21,2,1.0,1.0,1.0,3.0,Westminster,Entire rental unit,Entire home/apt,241.67,238.61
+2026-03-21,1,1.0,1.0,1.0,2.0,Hammersmith and Fulham,Private room in rental unit,Private room,86.5,81.74
+2026-03-21,8,1.0,4.0,4.0,4.0,Lewisham,Entire home,Entire home/apt,289.75,307.24
+2026-03-21,5,2.0,2.0,3.0,5.0,Croydon,Entire rental unit,Entire home/apt,135.0,173.96
+2026-03-21,4,1.0,1.0,2.0,2.0,Tower Hamlets,Entire serviced apartment,Entire home/apt,188.68,186.97
+2026-03-21,10,2.5,5.0,4.0,2.0,Hackney,Entire home,Entire home/apt,799.0,601.26
+2026-03-21,6,2.0,3.0,3.0,2.0,Newham,Entire rental unit,Entire home/apt,241.9,295.99
+2026-03-21,3,1.0,1.0,1.0,2.0,Islington,Entire condo,Entire home/apt,275.4,201.27
+2026-03-21,2,1.0,1.0,1.0,1.0,Waltham Forest,Private room in home,Private room,132.38,65.71
+2026-03-21,6,2.0,3.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,543.0,470.55
+2026-03-21,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,103.0,238.41
+2026-03-21,2,1.0,1.0,1.0,6.0,Tower Hamlets,Private room in rental unit,Private room,58.63,82.04
+2026-03-21,2,1.0,1.0,1.0,1.0,Hillingdon,Private room in home,Private room,29.0,64.04
+2026-03-21,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,253.0,254.52
+2026-03-21,10,4.0,4.0,5.0,3.0,Camden,Entire townhouse,Entire home/apt,1160.0,825.89
+2026-03-21,2,1.0,1.0,2.0,3.0,Kensington and Chelsea,Entire serviced apartment,Entire home/apt,320.67,230.62
+2026-03-21,1,0.0,1.0,1.0,1.0,Islington,Private room in rental unit,Private room,62.0,77.49
+2026-03-21,4,1.0,2.0,0.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,248.0,242.44
+2026-03-21,2,1.0,1.0,,1.0,Westminster,Room in hotel,Private room,73.5,177.63
+2026-03-21,2,1.0,1.0,1.0,2.0,Camden,Private room in rental unit,Private room,88.0,105.89
+2026-03-21,6,1.0,2.0,4.0,1.0,Westminster,Entire rental unit,Entire home/apt,201.0,361.78
+2026-03-21,4,1.0,1.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,151.2,272.59
+2026-03-21,3,3.0,1.0,3.0,1.0,Islington,Private room in rental unit,Private room,90.78,111.19
+2026-03-21,6,2.0,3.0,3.0,1.0,Barnet,Entire condo,Entire home/apt,260.5,270.42
+2026-03-21,2,1.0,1.0,1.0,4.0,Haringey,Private room in home,Private room,101.5,69.41
+2026-03-21,4,2.0,2.0,2.0,3.0,Westminster,Entire rental unit,Entire home/apt,1049.33,346.73
+2026-03-21,4,1.0,1.0,2.0,2.0,Merton,Entire rental unit,Entire home/apt,137.0,177.14
+2026-03-21,7,2.0,2.0,4.0,1.0,Camden,Entire rental unit,Entire home/apt,518.0,357.73
+2026-03-21,6,3.0,3.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,1017.5,507.32
+2026-03-21,2,1.0,1.0,0.0,2.0,Harrow,Private room in home,Private room,71.5,63.7
+2026-03-21,12,2.5,3.0,6.0,3.0,Newham,Entire rental unit,Entire home/apt,406.33,467.59
+2026-03-21,1,1.0,1.0,1.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,119.0,224.85
+2026-03-21,4,1.0,1.0,2.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,130.0,196.26
+2026-03-21,2,1.0,1.0,1.0,1.0,Greenwich,Private room in guesthouse,Private room,97.0,74.42
+2026-03-21,4,1.0,2.0,2.0,7.0,Hackney,Entire rental unit,Entire home/apt,183.0,204.29
+2026-03-21,4,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,235.0,287.52
+2026-03-21,4,1.0,1.0,1.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,237.0,219.76
+2026-03-21,5,1.0,2.0,2.0,2.0,Brent,Entire rental unit,Entire home/apt,208.27,227.11
+2026-03-21,2,1.5,1.0,1.0,1.0,Wandsworth,Private room in townhouse,Private room,80.0,109.06
+2026-03-21,2,1.0,0.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,108.0,202.22
+2026-03-21,3,1.0,1.0,2.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,174.0,178.76
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,560.0,245.04
+2026-03-21,2,1.0,1.0,1.0,1.0,Islington,Private room in guesthouse,Private room,97.0,96.26
+2026-03-21,9,2.0,3.0,7.0,5.0,Haringey,Entire rental unit,Entire home/apt,310.0,307.06
+2026-03-21,4,1.0,1.0,3.0,2.0,Islington,Entire rental unit,Entire home/apt,160.0,193.24
+2026-03-21,2,2.0,1.0,2.0,4.0,Islington,Entire condo,Entire home/apt,236.0,191.74
+2026-03-21,4,2.0,2.0,1.0,4.0,Lambeth,Entire condo,Entire home/apt,173.25,245.31
+2026-03-21,4,1.0,1.0,2.0,3.0,Newham,Private room in condo,Private room,122.03,97.39
+2026-03-21,4,1.0,2.0,2.0,1.0,Southwark,Entire home,Entire home/apt,179.0,221.28
+2026-03-21,6,3.0,3.0,3.0,2.0,Hounslow,Entire rental unit,Entire home/apt,340.0,289.24
+2026-03-21,1,1.5,1.0,1.0,3.0,Kingston upon Thames,Private room in home,Private room,56.0,70.64
+2026-03-21,2,1.0,1.0,1.0,1.0,Hackney,Entire rental unit,Entire home/apt,184.0,159.44
+2026-03-21,5,2.0,2.0,3.0,2.0,Hammersmith and Fulham,Entire condo,Entire home/apt,192.0,277.44
+2026-03-21,1,1.0,0.0,1.0,2.0,Southwark,Entire rental unit,Entire home/apt,120.0,127.5
+2026-03-21,8,3.5,4.0,4.0,2.0,Redbridge,Entire home,Entire home/apt,342.4,401.63
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Private room,77.0,183.17
+2026-03-21,4,1.0,1.0,2.0,1.0,Brent,Entire rental unit,Entire home/apt,106.5,180.66
+2026-03-21,3,1.0,1.0,2.0,1.0,Redbridge,Private room in home,Private room,57.06,71.44
+2026-03-21,1,1.0,1.0,1.0,3.0,Westminster,Private room in rental unit,Private room,113.0,115.53
+2026-03-21,8,2.0,4.0,5.0,2.0,Hounslow,Entire home,Entire home/apt,328.5,351.0
+2026-03-21,4,2.0,2.0,2.0,2.0,Southwark,Entire condo,Entire home/apt,268.0,250.74
+2026-03-21,1,0.5,1.0,1.0,1.0,Westminster,Private room in rental unit,Private room,130.0,112.47
+2026-03-21,2,1.0,1.0,1.0,1.0,Lambeth,Entire loft,Entire home/apt,120.0,147.75
+2026-03-21,2,1.0,1.0,2.0,1.0,Lambeth,Private room in home,Private room,63.0,76.01
+2026-03-21,2,1.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,277.0,240.36
+2026-03-21,3,0.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,312.5,242.91
+2026-03-21,2,1.0,1.0,1.0,2.0,Camden,Entire rental unit,Entire home/apt,207.5,200.76
+2026-03-21,2,2.0,1.0,1.0,1.0,Wandsworth,Private room in home,Private room,98.14,100.73
+2026-03-21,8,3.5,6.0,6.0,7.0,Lewisham,Entire home,Entire home/apt,660.29,468.97
+2026-03-21,2,1.0,1.0,2.0,4.0,Ealing,Private room in condo,Private room,94.47,71.37
+2026-03-21,4,2.0,2.0,2.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,333.0,341.43
+2026-03-21,2,1.0,0.0,1.0,2.0,Richmond upon Thames,Private room in rental unit,Private room,100.0,77.61
+2026-03-21,1,1.0,1.0,1.0,1.0,Islington,Private room in rental unit,Private room,108.0,84.22
+2026-03-21,1,1.0,1.0,1.0,2.0,Camden,Private room in rental unit,Private room,58.0,97.12
+2026-03-21,3,1.0,1.0,2.0,1.0,Brent,Private room in home,Private room,57.06,82.99
+2026-03-21,4,1.0,2.0,2.0,2.0,Camden,Entire condo,Entire home/apt,227.27,286.8
+2026-03-21,6,1.0,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,292.0,381.81
+2026-03-21,6,2.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,635.0,405.13
+2026-03-21,4,1.0,2.0,0.0,2.0,Brent,Entire rental unit,Entire home/apt,198.5,221.56
+2026-03-21,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,303.0,278.85
+2026-03-21,2,1.0,1.0,1.0,5.0,Hackney,Entire rental unit,Entire home/apt,217.0,154.85
+2026-03-21,4,1.0,1.0,1.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,177.8,200.9
+2026-03-21,6,1.5,3.0,4.0,4.0,Tower Hamlets,Entire home,Entire home/apt,375.5,290.66
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,79.0,106.67
+2026-03-21,2,1.0,1.0,1.0,1.0,Croydon,Entire rental unit,Entire home/apt,88.0,116.46
+2026-03-21,9,3.0,3.0,5.0,2.0,Newham,Entire home,Entire home/apt,282.0,397.45
+2026-03-21,4,1.0,2.0,2.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,165.75,228.03
+2026-03-21,2,1.0,1.0,1.0,3.0,Barnet,Entire rental unit,Entire home/apt,87.95,128.22
+2026-03-21,1,1.0,1.0,1.0,1.0,Barking and Dagenham,Private room in home,Private room,53.86,52.22
+2026-03-21,2,1.0,1.0,1.0,2.0,Barking and Dagenham,Private room in condo,Private room,61.63,63.26
+2026-03-21,4,1.0,1.0,1.0,1.0,Hackney,Entire rental unit,Entire home/apt,137.0,189.4
+2026-03-21,1,1.0,1.0,1.0,3.0,Wandsworth,Private room in rental unit,Private room,57.0,88.16
+2026-03-21,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in bed and breakfast,Private room,67.0,117.45
+2026-03-21,2,1.0,1.0,1.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,411.0,234.95
+2026-03-21,4,1.0,2.0,2.0,2.0,Lambeth,Entire rental unit,Entire home/apt,173.0,208.17
+2026-03-21,1,1.0,1.0,1.0,1.0,Kensington and Chelsea,Entire condo,Entire home/apt,114.17,233.55
+2026-03-21,4,2.0,2.0,2.0,4.0,Islington,Entire condo,Entire home/apt,490.75,264.57
+2026-03-21,4,1.0,2.0,3.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,196.0,221.15
+2026-03-21,2,2.0,1.0,1.0,1.0,Tower Hamlets,Private room in home,Private room,109.0,87.89
+2026-03-21,4,1.0,1.0,2.0,7.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,319.0,187.85
+2026-03-21,4,2.0,2.0,2.0,5.0,Camden,Entire rental unit,Entire home/apt,429.2,285.49
+2026-03-21,8,2.0,4.0,5.0,3.0,Southwark,Entire home,Entire home/apt,508.0,411.14
+2026-03-21,2,1.0,1.0,1.0,3.0,Southwark,Private room in rental unit,Private room,110.33,84.49
+2026-03-21,4,1.0,1.0,2.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,260.0,186.09
+2026-03-21,2,2.0,1.0,1.0,1.0,Merton,Private room in rental unit,Private room,58.0,88.68
+2026-03-21,6,1.0,2.0,3.0,2.0,Redbridge,Entire rental unit,Entire home/apt,140.0,206.89
+2026-03-21,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,260.8,278.85
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Room in hotel,Private room,109.0,183.17
+2026-03-21,4,2.0,2.0,2.0,4.0,Ealing,Entire rental unit,Entire home/apt,332.75,191.57
+2026-03-21,6,2.0,1.0,4.0,1.0,Westminster,Entire rental unit,Entire home/apt,775.0,338.27
+2026-03-21,1,1.0,1.0,1.0,1.0,Lambeth,Private room in home,Private room,113.0,71.88
+2026-03-21,4,2.0,2.0,2.0,1.0,Southwark,Entire rental unit,Entire home/apt,464.4,236.59
+2026-03-21,2,1.0,1.0,1.0,2.0,Richmond upon Thames,Entire condo,Entire home/apt,151.2,182.87
+2026-03-21,2,2.0,1.0,2.0,1.0,Westminster,Private room in rental unit,Private room,83.0,134.66
+2026-03-21,4,1.0,2.0,2.0,3.0,Lambeth,Entire condo,Entire home/apt,308.33,220.63
+2026-03-21,6,2.0,3.0,3.0,3.0,Barnet,Entire rental unit,Entire home/apt,414.67,249.64
+2026-03-21,2,1.0,1.0,1.0,1.0,Islington,Private room in rental unit,Private room,70.0,91.84
+2026-03-21,5,2.0,2.0,3.0,1.0,Lambeth,Entire condo,Entire home/apt,230.0,257.0
+2026-03-21,2,1.0,1.0,1.0,3.0,Wandsworth,Entire condo,Entire home/apt,154.0,194.68
+2026-03-21,6,1.0,2.0,3.0,4.0,Waltham Forest,Entire condo,Entire home/apt,242.19,211.81
+2026-03-21,2,1.0,1.0,1.0,1.0,Southwark,Private room in rental unit,Private room,45.0,85.74
+2026-03-21,4,1.0,1.0,1.0,1.0,Camden,Private room in condo,Private room,101.0,134.62
+2026-03-21,1,2.0,1.0,1.0,3.0,Wandsworth,Private room in rental unit,Private room,53.33,95.82
+2026-03-21,2,1.0,1.0,1.0,1.0,Hackney,Entire rental unit,Entire home/apt,182.25,159.44
+2026-03-21,6,2.0,1.0,4.0,1.0,Westminster,Entire rental unit,Entire home/apt,775.0,338.27
+2026-03-21,2,1.0,1.0,1.0,1.0,Barnet,Entire serviced apartment,Entire home/apt,79.8,131.69
+2026-03-21,5,1.0,2.0,2.0,2.0,Hackney,Entire rental unit,Entire home/apt,186.5,230.91
+2026-03-21,3,1.0,2.0,2.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,200.0,227.22
+2026-03-21,1,1.0,1.0,,2.0,Croydon,Private room in home,Private room,40.0,51.29
+2026-03-21,6,2.0,3.0,3.0,2.0,Waltham Forest,Entire home,Entire home/apt,194.0,258.1
+2026-03-21,6,1.0,2.0,3.0,1.0,Hammersmith and Fulham,Entire serviced apartment,Entire home/apt,312.5,265.81
+2026-03-21,4,1.0,1.0,2.0,1.0,Islington,Entire condo,Entire home/apt,252.0,214.29
+2026-03-21,2,1.0,1.0,1.0,1.0,Barnet,Private room in rental unit,Private room,115.0,68.46
+2026-03-21,2,1.0,1.0,1.0,2.0,Croydon,Entire rental unit,Entire home/apt,129.2,115.61
+2026-03-21,1,2.0,1.0,1.0,1.0,Greenwich,Private room in home,Private room,126.0,67.22
+2026-03-21,10,3.0,5.0,5.0,2.0,Redbridge,Entire home,Entire home/apt,300.0,515.41
+2026-03-21,3,1.0,1.0,2.0,2.0,Hackney,Entire rental unit,Entire home/apt,167.5,167.3
+2026-03-21,6,2.0,2.0,5.0,1.0,Wandsworth,Entire serviced apartment,Entire home/apt,309.5,294.88
+2026-03-21,6,1.0,3.0,3.0,5.0,Camden,Entire condo,Entire home/apt,255.8,375.35
+2026-03-21,4,1.0,1.0,2.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,154.0,270.6
+2026-03-21,7,2.5,4.0,4.0,5.0,Bromley,Entire home,Entire home/apt,251.6,321.37
+2026-03-21,3,1.0,1.0,2.0,1.0,Redbridge,Entire rental unit,Entire home/apt,115.0,142.82
+2026-03-21,2,1.0,1.0,1.0,5.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,164.4,231.55
+2026-03-21,2,1.5,1.0,1.0,1.0,Camden,Private room in condo,Private room,52.0,118.08
+2026-03-21,4,1.0,1.0,2.0,4.0,Westminster,Entire rental unit,Entire home/apt,430.25,272.81
+2026-03-21,6,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,153.0,341.39
+2026-03-21,2,1.5,1.0,1.0,3.0,Hammersmith and Fulham,Private room in home,Private room,108.67,87.64
+2026-03-21,4,1.5,2.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,348.33,335.13
+2026-03-21,1,1.0,1.0,1.0,2.0,Kingston upon Thames,Private room in home,Private room,46.0,68.25
+2026-03-21,4,1.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,189.0,270.62
+2026-03-21,2,1.0,1.0,1.0,1.0,Greenwich,Private room in home,Private room,68.0,67.44
+2026-03-21,3,1.0,2.0,2.0,1.0,Westminster,Room in hotel,Private room,152.0,224.95
+2026-03-21,2,1.0,1.0,1.0,1.0,Newham,Private room in condo,Private room,100.0,85.72
+2026-03-21,2,1.0,1.0,1.0,1.0,Newham,Private room in rental unit,Private room,86.0,80.71
+2026-03-21,7,2.5,2.0,2.0,1.0,Ealing,Entire rental unit,Entire home/apt,145.0,264.13
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,97.0,242.12
+2026-03-21,2,1.0,1.0,2.0,7.0,Camden,Entire serviced apartment,Entire home/apt,271.71,189.98
+2026-03-21,2,1.0,1.0,1.0,2.0,Hackney,Entire rental unit,Entire home/apt,109.5,158.28
+2026-03-21,1,1.5,1.0,1.0,1.0,Greenwich,Private room in home,Private room,74.0,64.47
+2026-03-21,2,1.0,1.0,1.0,1.0,Haringey,Entire rental unit,Entire home/apt,87.0,141.89
+2026-03-21,7,2.0,3.0,4.0,5.0,Westminster,Entire rental unit,Entire home/apt,731.57,482.99
+2026-03-21,2,1.0,1.0,1.0,5.0,Newham,Private room in rental unit,Private room,86.0,78.37
+2026-03-21,7,2.0,2.0,4.0,1.0,Westminster,Entire rental unit,Entire home/apt,295.0,428.13
+2026-03-21,1,1.5,1.0,1.0,2.0,Haringey,Private room in home,Private room,40.0,67.34
+2026-03-21,2,1.0,1.0,1.0,3.0,Hackney,Private room in townhouse,Private room,101.0,88.78
+2026-03-21,1,1.0,1.0,1.0,1.0,Brent,Private room in home,Private room,543.0,71.96
+2026-03-21,2,1.0,1.0,1.0,2.0,Lambeth,Entire home,Entire home/apt,143.0,157.98
+2026-03-21,1,1.0,1.0,1.0,1.0,Ealing,Private room in loft,Private room,70.0,106.61
+2026-03-21,3,1.0,1.0,2.0,2.0,Westminster,Entire rental unit,Entire home/apt,175.8,254.03
+2026-03-21,2,3.0,1.0,1.0,2.0,Westminster,Private room in home,Private room,90.0,142.32
+2026-03-21,4,2.0,2.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,246.0,291.8
+2026-03-21,2,1.0,1.0,2.0,4.0,Bromley,Entire rental unit,Entire home/apt,142.5,124.04
+2026-03-21,1,1.0,1.0,1.0,7.0,Lewisham,Private room in home,Private room,33.78,56.49
+2026-03-21,4,1.0,2.0,2.0,2.0,Croydon,Entire rental unit,Entire home/apt,177.0,154.85
+2026-03-21,5,1.5,2.0,3.0,2.0,Westminster,Entire rental unit,Entire home/apt,257.75,354.18
+2026-03-21,4,1.0,1.0,2.0,3.0,Lambeth,Entire rental unit,Entire home/apt,179.0,177.84
+2026-03-21,4,1.5,1.0,3.0,4.0,Lambeth,Entire condo,Entire home/apt,142.0,190.53
+2026-03-21,5,3.0,3.0,3.0,3.0,Barnet,Entire home,Entire home/apt,296.0,252.79
+2026-03-21,4,1.0,1.0,2.0,1.0,Haringey,Entire condo,Entire home/apt,149.0,174.55
+2026-03-21,6,4.0,4.0,4.0,7.0,Wandsworth,Entire home,Entire home/apt,456.57,464.94
+2026-03-21,2,1.0,1.0,1.0,2.0,Tower Hamlets,Entire rental unit,Entire home/apt,115.33,160.35
+2026-03-21,1,1.5,2.0,2.0,3.0,Ealing,Private room in home,Private room,45.67,71.52
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,200.0,242.12
+2026-03-21,1,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Private room in home,Private room,67.0,78.23
+2026-03-21,6,1.0,3.0,5.0,2.0,Hillingdon,Entire rental unit,Entire home/apt,154.49,214.46
+2026-03-21,1,3.0,1.0,1.0,2.0,Wandsworth,Private room in rental unit,Private room,43.94,104.9
+2026-03-21,6,1.0,3.0,3.0,1.0,Newham,Entire home,Entire home/apt,274.0,278.87
+2026-03-21,2,1.0,1.0,1.0,1.0,Enfield,Private room in rental unit,Private room,38.0,76.44
+2026-03-21,2,1.0,0.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,97.5,206.87
+2026-03-21,2,1.0,1.0,1.0,2.0,Kensington and Chelsea,Entire condo,Entire home/apt,147.5,252.67
+2026-03-21,10,3.0,4.0,4.0,1.0,Islington,Entire vacation home,Entire home/apt,857.0,655.28
+2026-03-21,8,2.5,3.0,4.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,491.0,377.13
+2026-03-21,1,1.0,1.0,1.0,2.0,Hackney,Private room in condo,Private room,64.0,81.22
+2026-03-21,1,1.0,1.0,1.0,2.0,Greenwich,Private room in home,Private room,63.0,61.37
+2026-03-21,2,1.0,1.0,1.0,2.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,117.0,169.13
+2026-03-21,4,1.0,1.0,1.0,4.0,Ealing,Entire condo,Entire home/apt,142.25,167.07
+2026-03-21,4,1.0,1.0,2.0,1.0,Southwark,Private room in rental unit,Private room,155.0,98.84
+2026-03-21,1,1.0,1.0,1.0,3.0,Greenwich,Private room in home,Private room,62.33,60.92
+2026-03-21,6,1.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,556.32,384.61
+2026-03-21,4,1.0,2.0,2.0,3.0,Islington,Entire rental unit,Entire home/apt,329.33,229.83
+2026-03-21,1,,1.0,1.0,1.0,Hillingdon,Private room in home,Private room,66.0,58.71
+2026-03-21,1,1.5,1.0,1.0,1.0,Hillingdon,Private room in home,Private room,55.0,61.22
+2026-03-21,4,1.0,2.0,2.0,1.0,Hackney,Entire rental unit,Entire home/apt,204.55,213.43
+2026-03-21,4,1.0,0.0,2.0,3.0,Westminster,Entire rental unit,Entire home/apt,296.0,236.55
+2026-03-21,2,1.0,0.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,88.0,73.16
+2026-03-21,1,1.5,1.0,1.0,3.0,Enfield,Private room in home,Private room,40.0,68.41
+2026-03-21,3,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,236.0,251.97
+2026-03-21,6,1.0,2.0,4.0,1.0,Camden,Entire rental unit,Entire home/apt,280.0,302.26
+2026-03-21,2,1.5,1.0,1.0,1.0,Hillingdon,Private room in home,Private room,56.0,66.78
+2026-03-21,2,1.0,1.0,1.0,1.0,Kensington and Chelsea,Room in hotel,Private room,168.0,180.36
+2026-03-21,3,1.0,1.0,2.0,4.0,Enfield,Entire rental unit,Entire home/apt,294.0,150.13
+2026-03-21,4,1.0,2.0,2.0,2.0,Newham,Entire rental unit,Entire home/apt,194.0,203.64
+2026-03-21,3,1.0,1.0,1.0,2.0,Brent,Entire rental unit,Entire home/apt,185.5,169.67
+2026-03-21,12,2.0,3.0,7.0,1.0,Brent,Entire rental unit,Entire home/apt,350.0,451.83
+2026-03-21,2,1.0,1.0,1.0,4.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,194.86,166.67
+2026-03-21,2,1.0,1.0,1.0,2.0,Camden,Private room in home,Private room,102.5,100.62
+2026-03-21,4,1.0,1.0,2.0,1.0,Lambeth,Entire rental unit,Entire home/apt,204.0,180.46
+2026-03-21,2,1.0,0.0,2.0,1.0,Ealing,Entire rental unit,Entire home/apt,127.81,112.29
+2026-03-21,1,0.5,1.0,1.0,7.0,Ealing,Private room in rental unit,Private room,45.65,59.59
+2026-03-21,2,1.5,1.0,2.0,3.0,Kingston upon Thames,Private room in home,Private room,89.67,74.7
+2026-03-21,3,1.0,1.0,2.0,1.0,Enfield,Tiny home,Entire home/apt,96.0,170.46
+2026-03-21,6,2.0,3.0,3.0,3.0,Islington,Entire condo,Entire home/apt,357.0,356.53
+2026-03-21,12,2.0,6.0,6.0,3.0,Ealing,Entire home,Entire home/apt,344.26,627.73
+2026-03-21,2,1.0,1.0,1.0,1.0,Greenwich,Entire rental unit,Entire home/apt,92.44,134.89
+2026-03-21,4,2.0,2.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,328.09,351.82
+2026-03-21,4,1.0,1.0,2.0,3.0,Westminster,Entire rental unit,Entire home/apt,296.0,274.81
+2026-03-21,4,1.0,2.0,2.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,327.67,314.36
+2026-03-21,4,1.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,288.5,270.62
+2026-03-21,4,1.0,1.0,2.0,1.0,Barnet,Entire rental unit,Entire home/apt,100.0,149.93
+2026-03-21,2,1.0,1.0,1.0,1.0,Lambeth,Entire rental unit,Entire home/apt,115.5,156.64
+2026-03-21,2,1.0,1.0,1.0,4.0,Merton,Private room in condo,Private room,218.25,84.76
+2026-03-21,4,1.0,1.0,2.0,2.0,Richmond upon Thames,Entire rental unit,Entire home/apt,385.25,197.31
+2026-03-21,2,1.0,0.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,82.5,206.87
+2026-03-21,10,2.0,4.0,4.0,2.0,Southwark,Entire home,Entire home/apt,737.33,506.93
+2026-03-21,1,1.0,0.0,1.0,3.0,Southwark,Private room in rental unit,Private room,205.67,66.58
+2026-03-21,2,1.0,1.0,1.0,1.0,Hillingdon,Private room in rental unit,Private room,50.0,67.42
+2026-03-21,4,1.0,1.0,2.0,5.0,Camden,Entire rental unit,Entire home/apt,398.2,226.23
+2026-03-21,1,2.0,1.0,1.0,2.0,Ealing,Private room in rental unit,Private room,32.05,70.1
+2026-03-21,4,1.0,2.0,2.0,1.0,Islington,Entire rental unit,Entire home/apt,260.0,233.21
+2026-03-21,2,0.0,1.0,1.0,1.0,Southwark,Entire serviced apartment,Entire home/apt,260.0,151.58
+2026-03-21,3,1.0,1.0,2.0,3.0,Tower Hamlets,Entire rental unit,Entire home/apt,157.0,168.26
+2026-03-21,2,1.0,1.0,1.0,5.0,Hillingdon,Entire serviced apartment,Entire home/apt,168.6,125.95
+2026-03-21,6,2.0,2.0,4.0,1.0,Barnet,Entire condo,Entire home/apt,131.24,225.74
+2026-03-21,3,1.0,1.0,1.0,1.0,Hillingdon,Entire condo,Entire home/apt,115.26,149.15
+2026-03-21,6,2.5,3.0,4.0,2.0,Merton,Entire home,Entire home/apt,276.33,307.2
+2026-03-21,2,2.0,1.0,1.0,1.0,Hounslow,Private room in home,Private room,52.0,74.91
+2026-03-21,2,1.0,1.0,1.0,1.0,Islington,Private room in rental unit,Private room,172.0,91.84
+2026-03-21,2,1.0,1.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,277.0,240.36
+2026-03-21,4,1.0,1.0,2.0,3.0,Tower Hamlets,Entire condo,Entire home/apt,192.0,195.8
+2026-03-21,1,1.0,1.0,1.0,1.0,Bexley,Private room in home,Private room,63.0,50.97
+2026-03-21,2,1.0,1.0,1.0,1.0,Southwark,Private room in rental unit,Private room,308.0,85.74
+2026-03-21,4,1.0,1.0,1.0,1.0,Westminster,Entire rental unit,Entire home/apt,457.0,287.52
+2026-03-21,2,2.0,1.0,1.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,343.0,258.96
+2026-03-21,8,1.0,4.0,4.0,1.0,Brent,Entire home,Entire home/apt,265.7,381.73
+2026-03-21,2,1.0,1.0,1.0,1.0,Ealing,Entire rental unit,Entire home/apt,91.0,134.61
+2026-03-21,8,3.5,4.0,4.0,4.0,Wandsworth,Entire home,Entire home/apt,413.75,541.34
+2026-03-21,2,1.0,1.0,2.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,205.0,231.21
+2026-03-21,6,1.0,2.0,4.0,1.0,Tower Hamlets,Entire rental unit,Entire home/apt,246.5,241.53
+2026-03-21,5,1.0,2.0,2.0,4.0,Haringey,Entire condo,Entire home/apt,192.25,216.25
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire condo,Entire home/apt,215.0,258.48
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,168.0,202.23
+2026-03-21,1,1.0,2.0,2.0,1.0,Sutton,Private room in home,Private room,35.0,59.29
+2026-03-21,1,1.0,1.0,1.0,1.0,Wandsworth,Private room in condo,Private room,89.0,95.02
+2026-03-21,2,1.0,1.0,1.0,1.0,Lambeth,Entire condo,Entire home/apt,161.0,167.25
+2026-03-21,4,1.0,1.0,2.0,4.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,278.25,268.64
+2026-03-21,4,1.0,2.0,2.0,1.0,Camden,Entire rental unit,Entire home/apt,134.0,270.62
+2026-03-21,2,1.0,1.0,1.0,5.0,Islington,Private room in home,Private room,97.0,84.73
+2026-03-21,2,1.0,1.0,1.0,2.0,Hackney,Private room in rental unit,Private room,101.0,83.39
+2026-03-21,6,1.0,4.0,4.0,3.0,Merton,Entire townhouse,Entire home/apt,274.0,361.66
+2026-03-21,1,1.0,1.0,2.0,1.0,Bromley,Private room in rental unit,Private room,155.0,61.15
+2026-03-21,3,1.0,1.0,2.0,1.0,Merton,Private room in rental unit,Private room,71.0,86.27
+2026-03-21,5,1.0,2.0,4.0,4.0,Barnet,Entire home,Entire home/apt,185.5,177.52
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire condo,Entire home/apt,237.0,258.48
+2026-03-21,4,2.0,2.0,2.0,2.0,Islington,Entire rental unit,Entire home/apt,184.5,251.47
+2026-03-21,5,1.0,2.0,2.0,3.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,478.0,342.54
+2026-03-21,2,1.0,1.0,0.0,1.0,Westminster,Entire rental unit,Entire home/apt,224.0,249.65
+2026-03-21,1,2.0,1.0,1.0,2.0,Croydon,Private room in home,Private room,63.0,57.54
+2026-03-21,2,1.0,1.0,1.0,3.0,Croydon,Entire rental unit,Entire home/apt,171.33,114.77
+2026-03-21,2,1.0,1.0,1.0,2.0,Hounslow,Entire rental unit,Entire home/apt,120.0,136.81
+2026-03-21,2,3.0,1.0,1.0,1.0,Tower Hamlets,Private room in rental unit,Private room,51.35,100.53
+2026-03-21,2,1.0,1.0,1.0,5.0,Wandsworth,Entire rental unit,Entire home/apt,125.6,179.7
+2026-03-21,2,1.0,1.0,1.0,7.0,Wandsworth,Private room in home,Private room,87.86,88.69
+2026-03-21,2,1.0,1.0,1.0,1.0,Hounslow,Private room in guest suite,Private room,55.0,93.87
+2026-03-21,2,1.0,1.0,1.0,1.0,Croydon,Entire rental unit,Entire home/apt,160.0,116.46
+2026-03-21,1,1.0,1.0,1.0,2.0,Southwark,Private room in rental unit,Private room,48.0,78.04
+2026-03-21,4,2.0,2.0,2.0,2.0,Hackney,Entire rental unit,Entire home/apt,219.0,230.16
+2026-03-21,2,1.0,1.0,1.0,2.0,Camden,Entire condo,Entire home/apt,136.0,214.34
+2026-03-21,2,1.0,1.0,1.0,4.0,Southwark,Entire rental unit,Entire home/apt,106.0,159.19
+2026-03-21,2,1.0,1.0,1.0,2.0,Barnet,Entire rental unit,Entire home/apt,107.0,129.17
+2026-03-21,1,1.0,1.0,1.0,1.0,Newham,Entire rental unit,Entire home/apt,147.0,140.58
+2026-03-21,3,0.0,0.0,1.0,3.0,Merton,Entire rental unit,Entire home/apt,87.33,131.75
+2026-03-21,4,2.0,2.0,2.0,2.0,Barnet,Entire rental unit,Entire home/apt,475.0,187.9
+2026-03-21,6,2.5,3.0,4.0,5.0,Kensington and Chelsea,Entire home,Entire home/apt,415.43,462.12
+2026-03-21,4,1.0,2.0,3.0,1.0,Westminster,Private room in home,Private room,377.0,157.73
+2026-03-21,5,1.0,2.0,2.0,1.0,Hackney,Entire rental unit,Entire home/apt,191.5,232.6
+2026-03-21,5,3.0,3.0,4.0,2.0,Wandsworth,Entire home,Entire home/apt,548.0,350.8
+2026-03-21,4,1.0,2.0,3.0,1.0,Brent,Entire home,Entire home/apt,155.0,206.83
+2026-03-21,8,1.0,1.0,8.0,1.0,Camden,Room in hotel,Private room,176.0,206.84
+2026-03-21,4,1.0,2.0,2.0,3.0,Croydon,Entire rental unit,Entire home/apt,131.33,153.72
+2026-03-21,8,1.0,1.0,3.0,1.0,Camden,Entire rental unit,Entire home/apt,189.5,318.57
+2026-03-21,4,1.0,1.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,198.0,278.85
+2026-03-21,1,1.0,1.0,1.0,1.0,Redbridge,Private room in townhouse,Private room,92.0,69.94
+2026-03-21,5,1.0,1.0,2.0,1.0,Ealing,Private room in home,Private room,61.62,84.65
+2026-03-21,4,2.0,2.0,2.0,2.0,Newham,Entire condo,Entire home/apt,116.97,236.16
+2026-03-21,2,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,205.41,170.37
+2026-03-21,2,1.0,1.0,1.0,2.0,Bromley,Private room in guest suite,Private room,58.0,88.39
+2026-03-21,2,1.0,1.0,1.0,5.0,Westminster,Entire condo,Entire home/apt,225.4,251.04
+2026-03-21,4,1.0,1.0,2.0,3.0,Kensington and Chelsea,Entire condo,Entire home/apt,367.67,288.88
+2026-03-21,2,1.0,1.0,1.0,1.0,City of London,Entire condo,Entire home/apt,548.0,334.89
+2026-03-21,1,1.0,1.0,1.0,1.0,Enfield,Private room in guest suite,Private room,57.06,90.71
+2026-03-21,2,1.0,1.0,1.0,3.0,Ealing,Entire condo,Entire home/apt,108.67,141.65
+2026-03-21,6,2.0,2.0,2.0,2.0,Ealing,Entire rental unit,Entire home/apt,250.0,230.87
+2026-03-21,3,1.0,1.0,1.0,1.0,Lambeth,Private room in rental unit,Private room,66.0,89.98
+2026-03-21,4,1.0,2.0,4.0,7.0,Croydon,Entire rental unit,Entire home/apt,138.33,140.4
+2026-03-21,5,1.0,2.0,2.0,4.0,Haringey,Entire condo,Entire home/apt,192.25,216.25
+2026-03-21,2,0.0,1.0,1.0,1.0,Tower Hamlets,Private room in hostel,Private room,113.0,98.49
+2026-03-21,4,2.0,2.0,3.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,1174.4,336.0
+2026-03-21,3,1.0,1.0,1.0,1.0,Lewisham,Entire condo,Entire home/apt,121.0,150.03
+2026-03-21,2,3.0,1.0,1.0,3.0,Ealing,Private room in home,Private room,44.0,78.37
+2026-03-21,2,1.0,0.0,1.0,2.0,Brent,Entire rental unit,Entire home/apt,1141.5,133.93
+2026-03-21,1,1.0,1.0,1.0,1.0,Camden,Private room in rental unit,Private room,54.78,97.84
+2026-03-21,1,1.0,1.0,2.0,2.0,Newham,Entire condo,Entire home/apt,170.0,144.51
+2026-03-21,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in rental unit,Private room,63.0,97.56
+2026-03-21,1,1.0,1.0,1.0,2.0,Haringey,Private room in condo,Private room,84.5,72.22
+2026-03-21,2,1.0,1.0,1.0,1.0,Barnet,Private room in guest suite,Private room,108.0,88.61
+2026-03-21,6,2.0,3.0,3.0,1.0,Camden,Entire condo,Entire home/apt,487.5,419.71
+2026-03-21,2,1.0,1.0,1.0,2.0,Haringey,Private room in condo,Private room,52.0,78.76
+2026-03-21,7,1.0,2.0,4.0,2.0,Camden,Entire rental unit,Entire home/apt,218.0,326.98
+2026-03-21,1,1.0,1.0,1.0,1.0,Haringey,Private room in rental unit,Private room,132.38,68.49
+2026-03-21,6,3.0,3.0,4.0,1.0,Bexley,Entire rental unit,Entire home/apt,371.0,228.63
+2026-03-21,2,1.0,1.0,1.0,1.0,Merton,Private room in home,Private room,63.0,77.51
+2026-03-21,5,1.0,2.0,3.0,3.0,Hackney,Entire rental unit,Entire home/apt,283.33,222.31
+2026-03-21,4,1.0,2.0,2.0,1.0,Lambeth,Entire rental unit,Entire home/apt,280.0,209.69
+2026-03-21,2,1.0,1.0,1.0,2.0,Bromley,Farm stay,Entire home/apt,91.5,144.19
+2026-03-21,2,1.0,1.0,1.0,4.0,Lewisham,Private room in home,Private room,49.0,63.01
+2026-03-21,8,2.5,4.0,4.0,3.0,Lambeth,Entire townhouse,Entire home/apt,313.0,491.47
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Entire rental unit,Entire home/apt,125.75,202.23
+2026-03-21,1,1.5,1.0,1.0,1.0,Hammersmith and Fulham,Private room in condo,Private room,61.0,91.17
+2026-03-21,5,1.0,1.0,3.0,1.0,Camden,Private room in rental unit,Private room,150.0,129.96
+2026-03-21,5,1.0,3.0,3.0,1.0,Waltham Forest,Entire condo,Entire home/apt,265.0,230.81
+2026-03-21,1,2.0,1.0,1.0,4.0,Brent,Private room in rental unit,Private room,47.0,80.54
+2026-03-21,5,1.0,3.0,4.0,4.0,Brent,Entire rental unit,Entire home/apt,316.75,244.58
+2026-03-21,2,1.0,1.0,1.0,2.0,Merton,Private room in home,Private room,136.0,76.94
+2026-03-21,2,1.0,1.0,2.0,2.0,Kingston upon Thames,Private room in home,Private room,79.88,72.18
+2026-03-21,4,2.0,2.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,256.67,291.8
+2026-03-21,2,1.0,1.0,1.0,2.0,Camden,Private room in rental unit,Private room,131.5,105.89
+2026-03-21,8,1.0,4.0,4.0,1.0,Brent,Entire home,Entire home/apt,265.7,381.73
+2026-03-21,2,1.5,1.0,1.0,1.0,Islington,Private room in rental unit,Private room,68.0,95.74
+2026-03-21,4,1.0,1.0,2.0,2.0,Tower Hamlets,Entire rental unit,Entire home/apt,188.5,184.73
+2026-03-21,4,2.0,2.0,2.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,520.0,356.06
+2026-03-21,2,1.0,0.0,1.0,7.0,Barnet,Entire rental unit,Entire home/apt,74.29,107.11
+2026-03-21,3,1.0,1.0,2.0,1.0,Brent,Entire rental unit,Entire home/apt,286.0,165.75
+2026-03-21,1,1.0,1.0,1.0,1.0,Hackney,Private room in rental unit,Private room,48.0,77.03
+2026-03-21,3,1.0,0.0,2.0,1.0,Westminster,Entire rental unit,Entire home/apt,149.0,220.25
+2026-03-21,6,3.0,3.0,3.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,588.0,499.57
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire serviced apartment,Entire home/apt,258.4,245.04
+2026-03-21,7,1.0,3.0,5.0,1.0,Newham,Entire rental unit,Entire home/apt,290.9,281.36
+2026-03-21,2,2.0,1.0,1.0,4.0,Barnet,Entire rental unit,Entire home/apt,113.0,138.3
+2026-03-21,4,1.0,1.0,2.0,1.0,Waltham Forest,Private room in home,Private room,115.0,75.79
+2026-03-21,1,1.0,1.0,2.0,1.0,Ealing,Private room in rental unit,Private room,73.0,62.97
+2026-03-21,6,2.0,3.0,6.0,6.0,Lewisham,Entire home,Entire home/apt,212.0,224.23
+2026-03-21,2,1.0,1.0,1.0,5.0,Wandsworth,Entire rental unit,Entire home/apt,165.0,179.7
+2026-03-21,4,2.0,2.0,2.0,2.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,710.5,343.92
+2026-03-21,2,2.0,1.0,1.0,1.0,Tower Hamlets,Private room in bed and breakfast,Private room,103.0,111.37
+2026-03-21,5,1.0,1.0,2.0,2.0,Tower Hamlets,Entire rental unit,Entire home/apt,164.33,201.33
+2026-03-21,5,1.0,3.0,2.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,236.45,313.47
+2026-03-21,4,1.0,1.0,2.0,1.0,Westminster,Room in hotel,Private room,213.0,210.99
+2026-03-21,2,1.0,1.0,1.0,1.0,Waltham Forest,Entire rental unit,Entire home/apt,114.33,131.46
+2026-03-21,1,1.0,1.0,1.0,3.0,Lambeth,Private room in condo,Private room,73.8,79.2
+2026-03-21,3,2.0,1.0,2.0,1.0,Wandsworth,Private room in home,Private room,47.7,106.5
+2026-03-21,11,1.0,4.0,0.0,3.0,Tower Hamlets,Entire rental unit,Entire home/apt,250.0,557.56
+2026-03-21,2,1.0,1.0,1.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,104.0,170.37
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Private room in home,Private room,128.0,121.45
+2026-03-21,2,1.5,1.0,1.0,2.0,Westminster,Private room in condo,Private room,120.67,140.42
+2026-03-21,2,1.0,1.0,2.0,1.0,Hammersmith and Fulham,Entire rental unit,Entire home/apt,284.0,165.22
+2026-03-21,9,5.0,3.0,7.0,1.0,Newham,Private room in home,Private room,247.64,219.73
+2026-03-21,2,1.0,1.0,1.0,1.0,Camden,Room in hotel,Private room,136.67,152.95
+2026-03-21,2,1.0,1.0,1.0,1.0,Westminster,Entire place,Entire home/apt,343.0,248.03
+2026-03-21,3,1.0,1.0,1.0,1.0,Barnet,Private room in rental unit,Private room,97.0,74.67
+2026-03-21,4,2.0,2.0,2.0,1.0,Wandsworth,Entire rental unit,Entire home/apt,215.0,268.96
+2026-03-21,2,1.0,1.0,1.0,2.0,Islington,Private room in rental unit,Private room,111.5,91.17
+2026-03-21,4,1.0,2.0,2.0,4.0,Westminster,Entire rental unit,Entire home/apt,201.5,316.92
+2026-03-21,4,1.0,2.0,2.0,3.0,Tower Hamlets,Entire home,Entire home/apt,180.33,216.48
+2026-03-21,2,1.0,1.0,,1.0,Tower Hamlets,Room in hotel,Private room,75.0,118.42
+2026-03-21,2,1.0,1.0,0.0,1.0,Kensington and Chelsea,Entire rental unit,Entire home/apt,203.0,245.82
+2026-03-21,8,3.0,3.0,3.0,1.0,Southwark,Entire rental unit,Entire home/apt,507.82,408.19
+2026-03-21,2,1.0,1.0,2.0,2.0,Camden,Entire rental unit,Entire home/apt,94.55,194.7
+2026-03-21,2,1.0,1.0,1.0,2.0,Haringey,Entire rental unit,Entire home/apt,155.2,140.85
+2026-03-21,1,1.0,1.0,1.0,2.0,Merton,Private room in home,Private room,47.0,70.55
+2026-03-21,3,1.0,1.0,2.0,2.0,Croydon,Entire rental unit,Entire home/apt,85.21,122.21
+2026-03-21,2,1.0,1.0,1.0,1.0,Tower Hamlets,Private room in townhouse,Private room,85.59,91.28
+2026-03-21,5,2.0,2.0,2.0,5.0,Southwark,Entire rental unit,Entire home/apt,125.0,250.41
+2026-03-21,2,1.0,1.0,1.0,1.0,Wandsworth,Private room in rental unit,Private room,95.0,97.56
+2026-03-21,4,2.0,2.0,2.0,1.0,Wandsworth,Entire home,Entire home/apt,252.0,273.24
+2026-03-21,4,1.0,2.0,3.0,1.0,Westminster,Entire rental unit,Entire home/apt,166.0,314.16
+2026-03-21,6,1.0,2.0,2.0,2.0,Newham,Entire rental unit,Entire home/apt,184.5,241.86
+2026-03-21,2,1.0,1.0,1.0,2.0,Haringey,Private room in home,Private room,95.5,70.44
+2026-03-21,2,1.5,1.0,1.0,2.0,Haringey,Entire rental unit,Entire home/apt,114.5,146.82
